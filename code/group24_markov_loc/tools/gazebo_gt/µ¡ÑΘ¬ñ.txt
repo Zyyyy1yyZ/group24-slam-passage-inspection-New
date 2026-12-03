@@ -1,0 +1,14 @@
+Group 24 / Member 2 —— Gazebo 真值实测步骤（Scene B，再换 C 重复）
+
+0) 先关掉以前开着的 Gazebo：  pkill -f "gz sim"
+1) 安装（只做一次）：  bash /mnt/c/Users/86195/Downloads/setup.sh
+2) 终端1（场景+SLAM+导航）： bash ~/group24_gt/run_scene.sh B
+      等 Gazebo 里看到机器人、RViz 里出现地图（约 30–60 秒）
+3) 终端2（你的定位器）：     bash ~/group24_gt/start_loc.sh
+4) 终端3（记录真值对比）：   source /opt/ros/jazzy/setup.bash && python3 ~/group24_gt/gt_record.py B
+      看到 "Aligned: ..." 和 "xx samples" 才算正常
+5) 终端4（让机器人自动走）： source /opt/ros/jazzy/setup.bash && python3 ~/group24_gt/tour.py B
+6) 终端4 显示 "TOUR DONE" 后，到终端3 按 Ctrl+C，结果在 ~/group24_gt/results/ 里
+      把 summary.txt、plot.png、samples.csv 发给 Claude
+7) 四个终端都 Ctrl+C，再执行一次 pkill -f "gz sim"，然后把上面的 B 全部换成 C 重跑
+      Scene C 很长；想先试短的：python3 ~/group24_gt/tour.py C --max 12

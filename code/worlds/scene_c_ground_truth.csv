@@ -1,0 +1,6 @@
+passage_id,connection,world_x_m,world_y_m,original_opening_m,clear_width_m,threshold_m,expected_class
+C1,start_to_target,-2.00,-2.63,1.20,0.46,0.51,unsafe
+C2,start_to_corridor,-4.00,-1.00,1.20,1.20,0.51,safe
+C3,corridor_to_office,0.00,3.00,0.90,0.90,0.51,safe
+C4,office_to_target,0.00,-1.00,0.70,0.70,0.51,safe
+C5,corridor_to_storage,4.00,3.00,0.56,0.56,0.51,safe
