@@ -1,0 +1,5 @@
+Hi both, I have put the frozen v5.3 code, all 30 formal runs, raw evidence and the report/slides drafts into one package. Both strategies achieved 40/40 correct labelled target decisions and all runs returned home. F26/C2 naturally triggered a second valid view and LiDAR fusion. F28 retained three failed exploration goals, although its five labelled decisions and return succeeded.
+
+Could you each check your algorithm description, version and contribution wording, and add or confirm your method section? Member2: please check the uncertainty/fusion and GT interpretation. Member3: please check passage detection, reinspection and the unmatched candidates.
+
+The planned coverage and collision metrics still lack validated measurements. We should agree how to complete or explicitly report that scope gap before calling the whole project finished. The current dataset does not establish an accuracy or speed advantage, so please retain that limitation. The earlier B/C development runs remain separate from these formal results.

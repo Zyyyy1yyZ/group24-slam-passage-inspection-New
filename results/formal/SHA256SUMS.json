@@ -1,0 +1,23 @@
+{
+  "F26_C2_reinspection_replay.json": "12e22fa19c718c371df200ff9f51d5120fee7b7fd23126f300ea134a78a23b76",
+  "FINAL_REVIEW_EN.txt": "092d53d0d231b878683c763dfd50e9f2cffc00eebf4c272a18725d198f557fde",
+  "TEAM_MESSAGE_EN.txt": "521b341bcb93737c93c276108508b5543a71311f7c4eb4b70bc3e4adf4846be8",
+  "audit_formal_campaign.py": "cf9f37c4963eb17cbdccf28ec7b31405a0b54cb585e87df9a5870ac288d2e8fd",
+  "evidence/F26_P3.json": "934f64c508c2ed360abcfc106ca4c1ce9b1f1cbcd085f6832c9551a39acfdc8c",
+  "evidence/F26_attempt.json": "16a79798023da234034653457cbabdedc807d9b8e5645e01e203d0aa056d0d50",
+  "evidence/F26_summary.json": "6cdbf766481f06ee701fa21189577433111b01724b193bbf60290e314974a247",
+  "evidence/F26_summary.txt": "09d58604d883918c786a30bcb27c81f7f7bc12fb6297a01cabd0a627b83cdfad",
+  "evidence/F26_test.log": "996464e634ac74b629846378e7b685b96663679781babf36dbdc0e85b1fde8fa",
+  "evidence/F28_attempt.json": "e81a4fee84b9b66e0009fc3e48a776697f9d55b2da0c7341824865916fd32c73",
+  "evidence/F28_summary.json": "e6aa4b73445bc9076ff994ce4f52a46b0c132d1489579bce77fb856ec2123788",
+  "evidence/F28_summary.txt": "db60ae0b6bda64b50c0243230dcb20e193f27564592ba94446c4bc42d5c9f5c3",
+  "evidence/F28_test.log": "9a5096c05d0189aa83bc99c021599522e245d122061769c2c1aa44b437829ea7",
+  "formal_30_trial_audit.json": "0f41265ad4b9171ef48e0cced8fd80de4bfbb7948c8fa68a86ea22836bc8b99b",
+  "formal_30_trials.csv": "4577b46befe41eebcf8c0a4fc237b340ab79256d7dd720df29f513861cd3b180",
+  "formal_80_target_decisions.csv": "faec0dd6722e75156581aaae87e8ee3767fa86047da20fea7ddba51b8f0423e1",
+  "formal_aggregate.csv": "c1c18d6bcdb9195d2a01c6c899fc8ab8983a0456d9ced7cc5e318ec2c5a218aa",
+  "formal_all_candidates.csv": "133ecddcd59f88b7ebcee114b1c85fc78c8b34faaea680b279a32935ef57e3fc",
+  "formal_runtime_comparison.png": "6f2857829e9c98c6e1ad6f267c7343e6c2c2930aefd53bddd49ecec972c8d45d",
+  "raw/formal_F30_C_selective_20261128_180653_535048.zip": "829308e332f522484d7e35f5147f7722e58993d8ff33bc8058b85cdd7af5c636",
+  "核对说明_中文.txt": "b4b57b98ee04ab495b4556cfad4d72d5b99ed5dfefca6055b776d94858d20c93"
+}

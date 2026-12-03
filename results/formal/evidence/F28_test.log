@@ -1,0 +1,91 @@
+17:24:39 Scene C, strategy single -> /home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/results/formal_F28_C_single_attempt_01
+17:24:39 Waiting for /map, /scan, Markov status and Nav2 ...
+17:24:41 1/4 Exploring: 39 goals
+17:24:45    goal 1/39 (0.18, 0.52) OK   loc=RELIABLE
+17:24:49    goal 2/39 (-0.13, 1.57) OK   loc=RELIABLE
+17:24:53    goal 3/39 (-0.19, 2.72) OK   loc=RELIABLE
+17:24:58    goal 4/39 (0.81, 3.92) OK   loc=RELIABLE
+17:25:04    goal 5/39 (0.86, 5.82) OK   loc=RELIABLE
+17:25:12    goal 6/39 (1.76, 6.57) OK   loc=RELIABLE
+17:25:15    goal 7/39 (2.66, 6.82) OK   loc=RELIABLE
+17:25:18    goal 8/39 (3.85, 6.77) OK   loc=DEGRADED
+17:25:23    goal 9/39 (4.00, 6.22) OK   loc=RELIABLE
+17:25:25    goal 10/39 (4.05, 5.52) OK   loc=RELIABLE
+17:26:24    goal 11/39 (4.15, 3.67) OK   loc=RELIABLE
+17:26:32    goal 12/39 (4.20, 1.17) OK   loc=RELIABLE
+17:26:38    goal 13/39 (5.54, 1.25) OK   loc=RELIABLE
+17:26:43    goal 14/39 (7.39, 0.94) OK   loc=RELIABLE
+17:27:40    goal 15/39 (7.74, 0.19) OK   loc=RELIABLE
+17:28:46    goal 16/39 (7.69, -0.91) OK   loc=RELIABLE
+17:28:48    goal 17/39 (7.39, -1.11) OK   loc=RELIABLE
+17:29:47    goal 18/39 (7.09, 6.94) OK   loc=RELIABLE
+17:29:59    goal 19/39 (8.00, 6.29) OK   loc=RELIABLE
+17:30:03    goal 20/39 (7.70, 6.39) OK   loc=RELIABLE
+17:30:07    goal 21/39 (8.35, 6.34) OK   loc=RELIABLE
+17:30:33    goal 22/39 (0.25, 7.34) OK   loc=RELIABLE
+17:30:58    goal 23/39 (7.93, 5.45) FAILED   loc=RELIABLE
+17:30:58    goal 24/39 (7.58, 4.30) FAILED   loc=RELIABLE
+17:30:58    goal 25/39 (8.33, 3.50) FAILED   loc=RELIABLE
+17:31:59    goal 26/39 (8.73, 3.40) OK   loc=RELIABLE
+17:32:09    goal 27/39 (9.58, 3.40) OK   loc=RELIABLE
+17:32:12    goal 28/39 (9.53, 3.80) OK   loc=RELIABLE
+17:33:08    goal 29/39 (-0.72, 6.45) OK   loc=RELIABLE
+17:33:30    goal 30/39 (1.34, -1.30) OK   loc=RELIABLE
+17:34:17    goal 31/39 (5.59, 5.00) OK   loc=RELIABLE
+17:34:39    goal 32/39 (5.54, 3.65) OK   loc=RELIABLE
+17:35:07    goal 33/39 (-0.06, 7.30) OK   loc=RELIABLE
+17:35:09    goal 34/39 (-0.37, 7.30) OK   loc=RELIABLE
+17:35:13    goal 35/39 (-0.52, 7.00) OK   loc=RELIABLE
+17:35:15    goal 36/39 (-0.52, 6.70) OK   loc=RELIABLE
+17:35:22    goal 37/39 (-0.12, 7.60) OK   loc=RELIABLE
+17:35:30    goal 38/39 (0.58, 7.00) OK   loc=RELIABLE
+17:35:49    goal 39/39 (0.00, 0.00) OK   loc=RELIABLE
+17:35:51 2/4 Map saved; Member 3's detector found 6 passage candidate(s):
+17:35:51    P1 wall_opening         centre (4.00, 6.05) map width 0.838 -> CONFIRMED_SAFE  (support 4)
+17:35:51    P2 restricted_clearance centre (2.05, 0.40) map width 0.383 -> CONFIRMED_UNSAFE  (support 3)
+17:35:51    P3 wall_opening         centre (0.02, 2.02) map width 1.150 -> CONFIRMED_SAFE  (support 2)
+17:35:51    P4 wall_opening         centre (4.00, 2.12) map width 0.675 -> CONFIRMED_SAFE  (support 2)
+17:35:51    P5 wall_opening         centre (7.99, 6.07) map width 0.500 -> UNCERTAIN  (support 2)
+17:35:51    P6 restricted_clearance centre (9.62, 3.87) map width 0.550 -> CONFIRMED_SAFE  (support 2)
+17:35:51 3/4 Inspecting (single)
+17:35:51  P3: map width 1.150 m (wall_opening)
+17:35:51    view 1: going to (0.02, 1.02) standoff 1.0 lateral 0.0
+17:35:58    LiDAR width 1.188 m  sigma 0.0081  allowance 0.000  end faces (True, True)  flags -
+17:35:59  P3: CONFIRMED_SAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 7.9 s
+17:35:59  P2: map width 0.383 m (restricted_clearance)
+17:35:59    view 1: going to (1.05, 0.40) standoff 1.0 lateral 0.0
+17:36:10    LiDAR width 0.446 m  sigma 0.0061  allowance 0.035  end faces (False, False)  flags -
+17:36:10  P2: CONFIRMED_UNSAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 9.1 s
+17:36:10  P4: map width 0.675 m (wall_opening)
+17:36:10    view 1: going to (4.00, 1.12) standoff 1.0 lateral 0.0
+17:37:00    LiDAR width 0.695 m  sigma 0.0071  allowance 0.018  end faces (True, False)  flags -
+17:37:00  P4: CONFIRMED_SAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 47.4 s
+17:37:00  P1: map width 0.838 m (wall_opening)
+17:37:00    view 1: going to (4.00, 5.05) standoff 1.0 lateral 0.0
+17:37:14    LiDAR width 0.893 m  sigma 0.0072  allowance 0.024  end faces (True, False)  flags -
+17:37:14  P1: CONFIRMED_SAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 11.2 s
+17:37:14  P5: map width 0.500 m (wall_opening)
+17:37:14    view 1: going to (7.99, 5.07) standoff 1.0 lateral 0.0
+17:37:42    LiDAR width 0.556 m  sigma 0.0062  allowance 0.000  end faces (True, True)  flags -
+17:37:42  P5: CONFIRMED_SAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 28.6 s
+17:37:42  P6: map width 0.550 m (restricted_clearance)
+17:37:42    view 1: going to (9.62, 4.87) standoff 1.0 lateral 0.0
+17:37:54    LiDAR width 0.608 m  sigma 0.0078  allowance 0.017  end faces (True, False)  flags -
+17:37:54  P6: CONFIRMED_SAFE  (baseline: single LiDAR width vs 0.51 m)  views 1, 9.5 s
+17:37:54 4/4 Returning to the start
+
+Group 24 full-system test  Scene C  strategy single  2026-11-28 17:24:39
+wall time 787.7 s, returned home: True, observe_now: True
+exploration goals reached: 36/39
+test passages found: 5/5   missed: none   extra candidates: 1
+decisions on test passages: correct 5, wrong 0 (false SAFE 0, false UNSAFE 0), unresolved 0; total views 5
+
+cand  true   width class      map   lidar   error decision                 views      s  result
+P3    C2       1.2 safe      1.15  1.1885 -0.0115 CONFIRMED_SAFE               1    7.9  correct
+P2    C1      0.46 unsafe   0.383  0.4461 -0.0139 CONFIRMED_UNSAFE             1    9.1  correct
+P4    C4       0.7 safe     0.675  0.6952 -0.0048 CONFIRMED_SAFE               1   47.4  correct
+P1    C3       0.9 safe     0.838  0.8928 -0.0072 CONFIRMED_SAFE               1   11.2  correct
+P5    C5      0.56 safe       0.5  0.5561 -0.0039 CONFIRMED_SAFE               1   28.6  correct
+P6                           0.55  0.6078         CONFIRMED_SAFE               1    9.5  not a test passage
+
+Results in /home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/results/formal_F28_C_single_attempt_01

@@ -1,0 +1,100 @@
+16:54:27 Scene C, strategy selective -> /home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/results/formal_F26_C_selective_attempt_01
+16:54:27 Waiting for /map, /scan, Markov status and Nav2 ...
+16:54:32 1/4 Exploring: 39 goals
+16:54:36    goal 1/39 (0.18, 0.52) OK   loc=RELIABLE
+16:54:40    goal 2/39 (-0.13, 1.57) OK   loc=RELIABLE
+16:54:44    goal 3/39 (-0.19, 2.72) OK   loc=RELIABLE
+16:54:49    goal 4/39 (0.81, 3.92) OK   loc=RELIABLE
+16:54:54    goal 5/39 (0.86, 5.82) OK   loc=RELIABLE
+16:55:00    goal 6/39 (1.76, 6.57) OK   loc=RELIABLE
+16:55:04    goal 7/39 (2.66, 6.82) OK   loc=RELIABLE
+16:55:10    goal 8/39 (3.85, 6.77) OK   loc=DEGRADED
+16:55:14    goal 9/39 (4.00, 6.22) OK   loc=RELIABLE
+16:55:17    goal 10/39 (4.05, 5.52) OK   loc=RELIABLE
+16:55:23    goal 11/39 (4.15, 3.67) OK   loc=RELIABLE
+16:55:30    goal 12/39 (4.20, 1.17) OK   loc=RELIABLE
+16:55:36    goal 13/39 (5.54, 1.25) OK   loc=RELIABLE
+16:55:43    goal 14/39 (7.39, 0.94) OK   loc=RELIABLE
+16:56:39    goal 15/39 (7.74, 0.19) OK   loc=RELIABLE
+16:57:42    goal 16/39 (7.69, -0.91) OK   loc=RELIABLE
+16:57:45    goal 17/39 (7.39, -1.11) OK   loc=RELIABLE
+16:58:42    goal 18/39 (7.09, 6.94) OK   loc=RELIABLE
+16:58:53    goal 19/39 (8.00, 6.29) OK   loc=RELIABLE
+16:58:57    goal 20/39 (7.70, 6.39) OK   loc=RELIABLE
+16:59:01    goal 21/39 (8.35, 6.34) OK   loc=RELIABLE
+16:59:28    goal 22/39 (0.25, 7.34) OK   loc=RELIABLE
+17:00:02    goal 23/39 (7.93, 5.45) OK   loc=RELIABLE
+17:00:08    goal 24/39 (7.58, 4.30) OK   loc=RELIABLE
+17:01:10    goal 25/39 (8.33, 3.50) OK   loc=RELIABLE
+17:01:12    goal 26/39 (8.73, 3.40) OK   loc=RELIABLE
+17:01:24    goal 27/39 (9.58, 3.40) OK   loc=RELIABLE
+17:01:27    goal 28/39 (9.53, 3.80) OK   loc=RELIABLE
+17:03:11    goal 29/39 (-0.72, 6.45) OK   loc=RELIABLE
+17:03:36    goal 30/39 (1.34, -1.30) OK   loc=RELIABLE
+17:04:31    goal 31/39 (5.59, 5.00) OK   loc=RELIABLE
+17:04:51    goal 32/39 (5.54, 3.65) OK   loc=RELIABLE
+17:05:19    goal 33/39 (-0.06, 7.30) OK   loc=RELIABLE
+17:05:21    goal 34/39 (-0.37, 7.30) OK   loc=RELIABLE
+17:05:25    goal 35/39 (-0.52, 7.00) OK   loc=RELIABLE
+17:05:28    goal 36/39 (-0.52, 6.70) OK   loc=RELIABLE
+17:05:35    goal 37/39 (-0.12, 7.60) OK   loc=RELIABLE
+17:05:44    goal 38/39 (0.58, 7.00) OK   loc=RELIABLE
+17:06:03    goal 39/39 (0.00, 0.00) OK   loc=RELIABLE
+17:06:05 2/4 Map saved; Member 3's detector found 7 passage candidate(s):
+17:06:05    P1 wall_opening         centre (4.01, 6.07) map width 0.850 -> CONFIRMED_SAFE  (support 3)
+17:06:05    P2 wall_opening         centre (4.02, 2.07) map width 0.650 -> CONFIRMED_SAFE  (support 3)
+17:06:05    P3 wall_opening         centre (0.02, 2.11) map width 1.250 -> CONFIRMED_SAFE  (support 2)
+17:06:05    P4 restricted_clearance centre (1.95, 0.41) map width 0.400 -> CONFIRMED_UNSAFE  (support 2)
+17:06:05    P5 restricted_clearance centre (5.70, 4.76) map width 0.400 -> CONFIRMED_UNSAFE  (support 2)
+17:06:05    P6 restricted_clearance centre (5.72, 3.96) map width 0.350 -> CONFIRMED_UNSAFE  (support 2)
+17:06:05    P7 wall_opening         centre (8.00, 6.06) map width 0.500 -> UNCERTAIN  (support 2)
+17:06:05 3/4 Inspecting (selective)
+17:06:05  P3: map width 1.250 m (wall_opening)
+17:06:05    view 1: going to (0.02, 1.11) standoff 1.0 lateral 0.0
+17:06:13    LiDAR width 1.186 m  sigma 0.0083  allowance 0.025  end faces (True, False)  flags -
+17:06:17    -> UNCERTAIN (map width 1.300 m and LiDAR 1.186 m disagree; second view needed); choosing another view
+17:06:17    view 2: going to (-0.33, 1.41) standoff 0.7 lateral -0.35
+17:06:23    LiDAR width 1.175 m  sigma 0.0110  allowance 0.014  end faces (False, True)  flags -
+17:06:23  P3: CONFIRMED_SAFE  (safe even with pessimistic error [map width 1.300 m ignored: 2 agreeing LiDAR views give 1.171 m])  views 2, 14.1 s
+17:06:23  P4: map width 0.400 m (restricted_clearance)
+17:06:23    view 1: going to (0.95, 0.41) standoff 1.0 lateral 0.0
+17:06:32    LiDAR width 0.455 m  sigma 0.0066  allowance 0.035  end faces (False, False)  flags -
+17:06:32  P4: CONFIRMED_UNSAFE  (too narrow even with optimistic error (geometry, not noise))  views 1, 9.5 s
+17:06:32  P2: map width 0.650 m (wall_opening)
+17:06:32    view 1: going to (4.02, 1.07) standoff 1.0 lateral 0.0
+17:07:22    LiDAR width 0.687 m  sigma 0.0067  allowance 0.000  end faces (True, True)  flags -
+17:07:23  P2: CONFIRMED_SAFE  (safe even with pessimistic error)  views 1, 47.4 s
+17:07:23  P6: map width 0.350 m (restricted_clearance)
+17:07:23    view 1: going to (5.47, 2.96) standoff 1.0 lateral -0.25
+17:07:39    LiDAR width 0.424 m  sigma 0.0073  allowance 0.000  end faces (True, True)  flags -
+17:07:39  P6: CONFIRMED_UNSAFE  (too narrow even with optimistic error (geometry, not noise))  views 1, 13.4 s
+17:07:39  P5: map width 0.400 m (restricted_clearance)
+17:07:39    view 1: going to (5.45, 3.56) standoff 1.2 lateral -0.25
+17:07:42    no width from this view: no clear opening among the wall returns; no clear opening among the wall returns; no clear opening among the wall returns
+17:07:42  P5: UNCERTAIN  (not observed)  views 1, 3.2 s
+17:07:42  P1: map width 0.850 m (wall_opening)
+17:07:42    view 1: going to (4.01, 5.07) standoff 1.0 lateral 0.0
+17:07:55    LiDAR width 0.888 m  sigma 0.0071  allowance 0.000  end faces (True, True)  flags -
+17:07:55  P1: CONFIRMED_SAFE  (safe even with pessimistic error)  views 1, 13.0 s
+17:07:55  P7: map width 0.500 m (wall_opening)
+17:07:55    view 1: going to (8.00, 5.06) standoff 1.0 lateral 0.0
+17:08:26    LiDAR width 0.562 m  sigma 0.0063  allowance 0.018  end faces (False, True)  flags -
+17:08:26  P7: CONFIRMED_SAFE  (safe even with pessimistic error)  views 1, 27.9 s
+17:08:26 4/4 Returning to the start
+
+Group 24 full-system test  Scene C  strategy selective  2026-11-28 16:54:27
+wall time 806.4 s, returned home: True, observe_now: True
+exploration goals reached: 39/39
+test passages found: 5/5   missed: none   extra candidates: 2
+decisions on test passages: correct 5, wrong 0 (false SAFE 0, false UNSAFE 0), unresolved 0; total views 6
+
+cand  true   width class      map   lidar   error decision                 views      s  result
+P3    C2       1.2 safe      1.25  1.1748 -0.0252 CONFIRMED_SAFE               2   14.1  correct
+P4    C1      0.46 unsafe     0.4  0.4549 -0.0051 CONFIRMED_UNSAFE             1    9.5  correct
+P2    C4       0.7 safe      0.65  0.6868 -0.0132 CONFIRMED_SAFE               1   47.4  correct
+P6                           0.35   0.424         CONFIRMED_UNSAFE             1   13.4  not a test passage
+P5                            0.4                 UNCERTAIN                    1    3.2  not a test passage
+P1    C3       0.9 safe      0.85  0.8885 -0.0115 CONFIRMED_SAFE               1   13.0  correct
+P7    C5      0.56 safe       0.5  0.5622  0.0022 CONFIRMED_SAFE               1   27.9  correct
+
+Results in /home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/results/formal_F26_C_selective_attempt_01

@@ -1,0 +1,13 @@
+Group 24 full-system test  Scene C  strategy single  2026-11-28 17:24:39
+wall time 787.7 s, returned home: True, observe_now: True
+exploration goals reached: 36/39
+test passages found: 5/5   missed: none   extra candidates: 1
+decisions on test passages: correct 5, wrong 0 (false SAFE 0, false UNSAFE 0), unresolved 0; total views 5
+
+cand  true   width class      map   lidar   error decision                 views      s  result
+P3    C2       1.2 safe      1.15  1.1885 -0.0115 CONFIRMED_SAFE               1    7.9  correct
+P2    C1      0.46 unsafe   0.383  0.4461 -0.0139 CONFIRMED_UNSAFE             1    9.1  correct
+P4    C4       0.7 safe     0.675  0.6952 -0.0048 CONFIRMED_SAFE               1   47.4  correct
+P1    C3       0.9 safe     0.838  0.8928 -0.0072 CONFIRMED_SAFE               1   11.2  correct
+P5    C5      0.56 safe       0.5  0.5561 -0.0039 CONFIRMED_SAFE               1   28.6  correct
+P6                           0.55  0.6078         CONFIRMED_SAFE               1    9.5  not a test passage

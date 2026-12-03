@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "scene": "C",
+  "strategy": "single",
+  "started": "2026-11-28 17:24:39",
+  "threshold_m": 0.51,
+  "observe_now_available": true,
+  "finished": "2026-11-28 17:38:43",
+  "wall_time_s": 787.7,
+  "returned_home": true,
+  "exploration": [
+   {
+    "goal": 1,
+    "x": 0.18,
+    "y": 0.52,
+    "ok": true,
+    "s": 4.1,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 2,
+    "x": -0.13,
+    "y": 1.57,
+    "ok": true,
+    "s": 3.5,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 3,
+    "x": -0.19,
+    "y": 2.72,
+    "ok": true,
+    "s": 4.5,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 4,
+    "x": 0.81,
+    "y": 3.92,
+    "ok": true,
+    "s": 4.5,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 5,
+    "x": 0.86,
+    "y": 5.82,
+    "ok": true,
+    "s": 5.8,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 6,
+    "x": 1.76,
+    "y": 6.57,
+    "ok": true,
+    "s": 4.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 7,
+    "x": 2.66,
+    "y": 6.82,
+    "ok": true,
+    "s": 3.8,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 8,
+    "x": 3.85,
+    "y": 6.77,
+    "ok": true,
+    "s": 3.1,
+    "loc": "DEGRADED",
+    "slam_consistent": true
+   },
+   {
+    "goal": 9,
+    "x": 4.0,
+    "y": 6.22,
+    "ok": true,
+    "s": 4.3,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 10,
+    "x": 4.05,
+    "y": 5.52,
+    "ok": true,
+    "s": 2.6,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 11,
+    "x": 4.15,
+    "y": 3.67,
+    "ok": true,
+    "s": 52.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 12,
+    "x": 4.2,
+    "y": 1.17,
+    "ok": true,
+    "s": 7.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 13,
+    "x": 5.54,
+    "y": 1.25,
+    "ok": true,
+    "s": 6.0,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 14,
+    "x": 7.39,
+    "y": 0.94,
+    "ok": true,
+    "s": 4.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 15,
+    "x": 7.74,
+    "y": 0.19,
+    "ok": true,
+    "s": 51.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 16,
+    "x": 7.69,
+    "y": -0.91,
+    "ok": true,
+    "s": 59.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 17,
+    "x": 7.39,
+    "y": -1.11,
+    "ok": true,
+    "s": 2.4,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 18,
+    "x": 7.09,
+    "y": 6.94,
+    "ok": true,
+    "s": 55.2,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 19,
+    "x": 8.0,
+    "y": 6.29,
+    "ok": true,
+    "s": 9.8,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 20,
+    "x": 7.7,
+    "y": 6.39,
+    "ok": true,
+    "s": 3.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 21,
+    "x": 8.35,
+    "y": 6.34,
+    "ok": true,
+    "s": 4.1,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 22,
+    "x": 0.25,
+    "y": 7.34,
+    "ok": true,
+    "s": 22.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 23,
+    "x": 7.93,
+    "y": 5.45,
+    "ok": false,
+    "s": 25.8,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 24,
+    "x": 7.58,
+    "y": 4.3,
+    "ok": false,
+    "s": 0.1,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 25,
+    "x": 8.33,
+    "y": 3.5,
+    "ok": false,
+    "s": 0.2,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 26,
+    "x": 8.73,
+    "y": 3.4,
+    "ok": true,
+    "s": 59.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 27,
+    "x": 9.58,
+    "y": 3.4,
+    "ok": true,
+    "s": 7.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 28,
+    "x": 9.53,
+    "y": 3.8,
+    "ok": true,
+    "s": 3.7,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 29,
+    "x": -0.72,
+    "y": 6.45,
+    "ok": true,
+    "s": 53.6,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 30,
+    "x": 1.34,
+    "y": -1.3,
+    "ok": true,
+    "s": 21.1,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 31,
+    "x": 5.59,
+    "y": 5.0,
+    "ok": true,
+    "s": 44.8,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 32,
+    "x": 5.54,
+    "y": 3.65,
+    "ok": true,
+    "s": 20.0,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 33,
+    "x": -0.06,
+    "y": 7.3,
+    "ok": true,
+    "s": 26.4,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 34,
+    "x": -0.37,
+    "y": 7.3,
+    "ok": true,
+    "s": 2.2,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 35,
+    "x": -0.52,
+    "y": 7.0,
+    "ok": true,
+    "s": 4.1,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 36,
+    "x": -0.52,
+    "y": 6.7,
+    "ok": true,
+    "s": 1.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 37,
+    "x": -0.12,
+    "y": 7.6,
+    "ok": true,
+    "s": 7.3,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 38,
+    "x": 0.58,
+    "y": 7.0,
+    "ok": true,
+    "s": 5.5,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   },
+   {
+    "goal": 39,
+    "x": 0.0,
+    "y": 0.0,
+    "ok": true,
+    "s": 18.9,
+    "loc": "RELIABLE",
+    "slam_consistent": true
+   }
+  ]
+ },
+ "rows": [
+  {
+   "candidate": "P3",
+   "true_passage": "C2",
+   "true_width_m": 1.2,
+   "true_class": "safe",
+   "map_width_m": 1.15,
+   "lidar_width_m": 1.1885,
+   "width_error_m": -0.0115,
+   "decision": "CONFIRMED_SAFE",
+   "views": 1,
+   "seconds": 7.9,
+   "result": "correct"
+  },
+  {
+   "candidate": "P2",
+   "true_passage": "C1",
+   "true_width_m": 0.46,
+   "true_class": "unsafe",
+   "map_width_m": 0.383,
+   "lidar_width_m": 0.4461,
+   "width_error_m": -0.0139,
+   "decision": "CONFIRMED_UNSAFE",
+   "views": 1,
+   "seconds": 9.1,
+   "result": "correct"
+  },
+  {
+   "candidate": "P4",
+   "true_passage": "C4",
+   "true_width_m": 0.7,
+   "true_class": "safe",
+   "map_width_m": 0.675,
+   "lidar_width_m": 0.6952,
+   "width_error_m": -0.0048,
+   "decision": "CONFIRMED_SAFE",
+   "views": 1,
+   "seconds": 47.4,
+   "result": "correct"
+  },
+  {
+   "candidate": "P1",
+   "true_passage": "C3",
+   "true_width_m": 0.9,
+   "true_class": "safe",
+   "map_width_m": 0.838,
+   "lidar_width_m": 0.8928,
+   "width_error_m": -0.0072,
+   "decision": "CONFIRMED_SAFE",
+   "views": 1,
+   "seconds": 11.2,
+   "result": "correct"
+  },
+  {
+   "candidate": "P5",
+   "true_passage": "C5",
+   "true_width_m": 0.56,
+   "true_class": "safe",
+   "map_width_m": 0.5,
+   "lidar_width_m": 0.5561,
+   "width_error_m": -0.0039,
+   "decision": "CONFIRMED_SAFE",
+   "views": 1,
+   "seconds": 28.6,
+   "result": "correct"
+  },
+  {
+   "candidate": "P6",
+   "true_passage": "",
+   "true_width_m": "",
+   "true_class": "",
+   "map_width_m": 0.55,
+   "lidar_width_m": 0.6078,
+   "width_error_m": "",
+   "decision": "CONFIRMED_SAFE",
+   "views": 1,
+   "seconds": 9.5,
+   "result": "not a test passage"
+  }
+ ],
+ "missed": []
+}

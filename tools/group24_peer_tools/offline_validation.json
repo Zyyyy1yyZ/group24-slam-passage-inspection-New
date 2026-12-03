@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-28",
+  "host": "macOS; not the user's ROS/Gazebo Ubuntu runtime",
+  "peer_self_check": "passed; source/import checks and saved Scene A detector",
+  "shell_and_python_syntax": "passed",
+  "independent_extraction": "157 peer files hash-identical to original ZIP; workspace package copy identical",
+  "tests": {
+    "passed": 48,
+    "failed": 3,
+    "member2_passed": 37,
+    "member3_passed": 11,
+    "failed_names": [
+      "test_assessment_localisation",
+      "test_degraded_localisation",
+      "test_reinspection"
+    ],
+    "observed_disagreement": "For p_left=(1,-0.28), p_right=(1,0.28), RELIABLE: old Member 3 assertions expect CONFIRMED_SAFE; v5.3 returns UNCERTAIN. No tests or algorithms changed."
+  },
+  "live_colcon_ros_gazebo": "not run locally; requires user's Ubuntu",
+  "next_scope": "one independent Scene A selective development reproduction, not formal repeated-trial evidence"
+}

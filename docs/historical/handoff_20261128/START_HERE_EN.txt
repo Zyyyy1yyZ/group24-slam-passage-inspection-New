@@ -1,0 +1,80 @@
+GROUP24 TEAM HANDOFF FOR REVIEW
+28 November 2026
+
+This package combines frozen source, the completed 30-run comparison, raw
+results and draft report material. It is not a claim that every proposal
+requirement is complete, and is not a full WSL operating-system backup.
+
+01_frozen_code/group24_peer_tools/peer_original.zip is the original Member2
+v5.3 source kit. Its SHA256 matches the formal campaign manifest. All 157
+frozen manifest entries match the enclosed original archive. The wrapper
+installs into a separate timestamped workspace and does not call the original
+install_full.sh or replace group24_ws. Existing helper READMEs include historical
+smoke-test instructions; use this file as the current handoff guide.
+
+01_frozen_code/group24_formal_study contains the actual final v3 helper source,
+including prior helper archives. Startup helper revisions are logged per trial;
+peer model, worlds, threshold and navigation configuration remain unchanged.
+
+02_formal_evidence/raw/formal_F30_C_selective_20261128_180653_535048.zip is the
+final cumulative export. It includes all 30 formal attempts, retained prestart
+failures, saved maps/scans, GT CSVs, logs, frozen exported core and helper source.
+The CSVs and audit JSON in 02_formal_evidence summarize those exact results.
+
+03_report_and_slides contains the English results/discussion section, English
+slides with Chinese speaker notes, and a plain-text copy of those notes. These
+are materials to merge with Members 2 and 3's method sections, not a complete
+course submission or a replacement for checking the assessment instructions.
+
+RESULTS AND LIMITS
+Both strategies correctly classified 40/40 labelled target instances each.
+All 30 runs returned home. F28 reached 36/39 exploration goals, so total goal
+reach is 637/640. F26/C2 naturally requested a second view and fused two valid
+LiDAR views 0.582 m apart. Its first-view baseline was already correct.
+There is no demonstrated general accuracy or speed superiority. Six extra
+candidates are outside the labelled test-passage set and remain unadjudicated.
+Known original offline suite status remains 48 pass and 3 older Member3
+boundary expectation mismatches against v5.3. Do not change assertions or the
+model merely to produce an all-pass report.
+
+UNFINISHED PROPOSAL ITEMS
+No aligned reachable-area coverage metric or validated collision-event count
+was collected for these 30 runs. The cumulative export contains no contact
+record or ROS bag. Nav2 collision-monitor settings are not historical physical
+contact counts; successful goals/return are not area coverage measurements.
+Coverage may be recoverable after defining and validating a reference region
+and frame registration. Historical collision counts cannot be invented.
+Preserve the existing dataset. Any additional instrumented experiments must be
+separately labelled, with their own configuration and run records.
+
+CURRENT REVIEW REQUEST
+Member2: confirm frozen model/version, uncertainty/fusion description and GT
+interpretation, especially F26/C2. Supply/confirm the final method section.
+Member3: confirm detector/assessment/reinspection description, handling of the
+six unmatched candidates and final method section.
+All: confirm contribution attribution, discuss the remaining proposal metrics
+and combine the final report and presentation under the actual course rules.
+
+OFFLINE RESULT REPLAY
+Requires Python with numpy, scipy, Pillow and PyYAML. Unzip the cumulative raw
+export into an empty temporary directory such as extracted/. Then run:
+python3 02_formal_evidence/audit_formal_campaign.py extracted/formal_v53_20261128_125652_173143 --output replay_output
+This audit starts no ROS nodes or simulation. Cross-archive/original-kit checks
+are additional provenance already recorded in the final audit JSON.
+
+OPTIONAL LIVE REPRODUCTION ON A SEPARATE REVIEW MACHINE
+Do not run these steps on Yi's completed machine merely to send the package.
+The review machine needs the project ROS2 Jazzy/Gazebo/TurtleBot3 dependencies,
+colcon and Python packages already installed. Copy the two helper directories
+from 01_frozen_code into the review user's home, then run:
+bash ~/group24_peer_tools/install.sh
+bash ~/group24_formal_study/run.sh --base "$HOME/group24_peer_trials/review_campaigns"
+The second command starts ONE new scheduled trial in a separate campaign.
+It is a reproduction, not an extension/replacement of the archived formal data.
+Only run with no old project simulation/localiser active. A new live restore
+has not been tested on this Mac; actual runs and helper revisions are archived.
+
+Do not distribute the old B/C development results as additional formal runs.
+They remain separate development evidence. Review the AI assistance declaration
+and contribution wording before final submission. Nothing has been sent to team
+members automatically.

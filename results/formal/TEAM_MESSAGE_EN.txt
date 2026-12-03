@@ -1,0 +1,5 @@
+Hi both, I have completed the 30-run formal evaluation of the frozen v5.3 pipeline: A/B/C x single/selective x five repetitions. Each strategy achieved 40/40 correct labelled target decisions, and all 30 runs returned home.
+
+Two findings to retain in the report: F26/C2 naturally triggered reinspection because the map and LiDAR disagreed. Two valid views, 0.582 m apart, were fused after rejecting the conflicting map prior, giving CONFIRMED_SAFE. This verifies the mechanism; the first-view baseline was already correct, so it does not establish an accuracy improvement. F28 reached 36/39 exploration goals, although it found and correctly classified all five targets and returned home. I have retained it in the results.
+
+The attached evidence pack includes the final cumulative raw results, per-trial tables, offline replay audit and these exceptions. Both methods reached ceiling target accuracy; timing includes navigation/recovery and extra candidates, so we should avoid claiming general speed or accuracy superiority. Please use this final formal dataset for the team report and keep the earlier B/C development results separately labelled.

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-28",
+  "host": "Mac; no ROS/Gazebo/colcon live orchestration performed here",
+  "syntax": "All Python parsed; Bash -n passed",
+  "local_tests": {
+    "passed": 30,
+    "failed": 0,
+    "covers": [
+      "30-slot schedule, five trials per scene and strategy",
+      "source freeze and rejection of changed code",
+      "prestart retry vs in-trial failure slot consumption",
+      "restart interruption retention",
+      "extra-candidate exclusion from target scoring",
+      "GT RMSE window excludes warmup/post-test samples",
+      "mocked successful and failed orchestration with owned-child cleanup",
+      "mocked interruption after test start",
+      "actual termination of a locally created disposable process group",
+      "active mapper never reset",
+      "inactive mapper activated at most once",
+      "unconfigured mapper configured then activated",
+      "transitional states observed without forced transition",
+      "lost transition reply followed by actual-state confirmation",
+      "rejected activation stops within a bounded window without blind retries",
+      "installer idempotence, backups and campaign preservation",
+      "unknown local helper edits abort before any writes",
+      "GT readiness requires fresh GZ history, recorder TF and matched pose publisher",
+      "early real initialization pose retained until timestamped GT/TF available",
+      "unsupported early pose not fabricated; newest supported real pose used",
+      "post-alignment pose processing delegates directly to peer recorder",
+      "health timer cancelled before alignment-ready marker",
+      "v3 installer idempotence and unknown-edit atomic abort with campaign preservation"
+    ]
+  },
+  "mock_results_are_not_formal_data": true,
+  "peer_known_compatibility": "48 passing peer/M3 tests and 3 older M3 boundary expectation mismatches; not changed by this wrapper",
+  "next_live_validation": "F14 B single repetition 2 attempt2; prior progress remains 13/30.",
+  "formal_runs_completed_locally": 0,
+  "revision": "bootstrap-v3-gt-readiness",
+  "live_status": "v1/v2 completed F01-F13; v2 lifecycle recovery was observed successful during F14 prestart attempt. v3 GT readiness/initial buffer not yet live-verified."
+}

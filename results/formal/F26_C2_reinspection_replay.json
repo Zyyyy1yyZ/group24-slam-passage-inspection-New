@@ -1,0 +1,99 @@
+{
+  "id": "F26",
+  "scene": "C",
+  "strategy": "selective",
+  "repetition": 3,
+  "candidate": "P3",
+  "target": "C2",
+  "actual_min_separation_m": 0.5819163232071708,
+  "stages": [
+    {
+      "view": 1,
+      "decision": "UNCERTAIN",
+      "reason": "map width 1.300 m and LiDAR 1.186 m disagree; second view needed",
+      "actual_pose": [
+        0.009159639167501246,
+        0.9049262311236508,
+        1.7245706087516004
+      ],
+      "estimate": {
+        "width": 1.185588584056665,
+        "sigma": 0.00825809059843312,
+        "budget": {
+          "sensor": 0.006572370982524456,
+          "edge_sampling": 0.024547662088213466,
+          "localisation": 0.0,
+          "model": 0.005
+        },
+        "bias": 0.0,
+        "overestimate_max": 0.024547662088213466,
+        "flags": [],
+        "end_face_seen": [
+          true,
+          false
+        ]
+      },
+      "fused": {
+        "width": 1.185588584056665,
+        "sigma": 0.00825809059843312,
+        "budget": {
+          "sensor": 0.006572370982524456,
+          "edge_sampling": 0.024547662088213466,
+          "localisation": 0.0,
+          "model": 0.005
+        },
+        "bias": 0.0,
+        "overestimate_max": 0.024547662088213466,
+        "flags": [],
+        "end_face_seen": [
+          true,
+          false
+        ]
+      },
+      "naive_decision": "CONFIRMED_SAFE"
+    },
+    {
+      "view": 2,
+      "decision": "CONFIRMED_SAFE",
+      "reason": "safe even with pessimistic error [map width 1.300 m ignored: 2 agreeing LiDAR views give 1.171 m]",
+      "actual_pose": [
+        -0.19125141960161435,
+        1.4512430025465997,
+        1.3093435021726547
+      ],
+      "estimate": {
+        "width": 1.174767208036331,
+        "sigma": 0.010979477524363075,
+        "budget": {
+          "sensor": 0.009774913130457679,
+          "edge_sampling": 0.014349208130655683,
+          "localisation": 0.0,
+          "model": 0.005
+        },
+        "bias": 0.0,
+        "overestimate_max": 0.014349208130655683,
+        "flags": [],
+        "end_face_seen": [
+          false,
+          true
+        ]
+      },
+      "fused": {
+        "width": 1.1705870358337367,
+        "sigma": 0.008106624707235706,
+        "budget": {
+          "sensor": 0.005485819962314492,
+          "localisation": 0.0,
+          "model": 0.003669019085722969,
+          "edge_sampling": 0.004707594123715086
+        },
+        "bias": 0.0,
+        "overestimate_max": 0.0,
+        "flags": [],
+        "end_face_seen": null
+      },
+      "naive_decision": "CONFIRMED_SAFE"
+    }
+  ],
+  "final_decision": "CONFIRMED_SAFE"
+}

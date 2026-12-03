@@ -1,0 +1,133 @@
+Group24 v5.3 formal campaign: final evidence review
+28 November 2026 | Yi Zhao, Member 1
+Campaign: formal_v53_20261128_125652_173143
+
+RESULT
+All 30 prespecified test slots completed: scenes A/B/C, single/selective,
+five fresh-session repetitions per scene and strategy. Both strategies
+correctly classified all 40 labelled target instances (80/80 combined),
+with no missed targets, false SAFE, false UNSAFE or unresolved target decisions.
+These are repeated observations of eight labelled passages across three scenes,
+not 80 distinct passages or 80 independent environments.
+
+All 30 runs returned home. Exploration reached 637/640 planned goals:
+29 runs reached every goal; F28 reached 36/39. Thus program completion and
+successful return must not be described as perfect navigation success.
+
+DESCRIPTIVE RESULTS
+Times are seconds, mean +/- sample SD across five runs. LiDAR MAE is mm;
+Markov/SLAM columns are mean per-run position RMSE in cm.
+
+Scene strategy   n targets goals   home  program wall seconds   MAE mm  MK cm  SLAM cm
+A  single     5   5/5    60/60   5/5   151.26 +/-  1.76    8.26   4.05   1.91
+A  selective  5   5/5    60/60   5/5   159.28 +/- 17.59    9.88   3.62   1.96
+B  single     5  10/10   65/65   5/5   104.74 +/- 21.06    6.03   4.47   1.42
+B  selective  5  10/10   65/65   5/5    95.38 +/-  0.44    4.89   4.70   1.58
+C  single     5  25/25  192/195  5/5   803.02 +/- 30.99    8.17   5.93   4.92
+C  selective  5  25/25  195/195  5/5   776.02 +/- 37.70    8.64   4.71   3.14
+
+A single observation means one robot pose with the median of three LiDAR
+frames. Same-pose scans do not reduce sigma. The width MAE above follows
+the peer summary: the last pose's median width, not selective fused width.
+Exact, unrounded values are in the CSVs. All times retain navigation,
+recovery and inspection of extra candidates. F10 and F11 had additional
+navigation recovery. C single and selective encountered different numbers
+of extra candidates (1 and 5 across five runs). The observed time differences
+are descriptive; they do not isolate a strategy speed advantage.
+
+NATURAL REINSPECTION: F26 / C2 / candidate P3
+The map measured 1.250 m; the model's one-cell correction produced a
+1.300 m map prior. First-pose LiDAR median was 1.185589 m (sigma 0.008258 m),
+with no exclusion flags. The original selective policy returned UNCERTAIN
+because map and LiDAR disagreed and requested another view.
+
+The robot moved to a second same-side pose, 0.581916 m from the first
+actual pose (above the 0.30 m guard). Second LiDAR median was 1.174767 m
+(sigma 0.010979 m), also with no exclusion flags. The two accepted views
+agreed; the original rule ignored the conflicting map prior and fused the
+LiDAR estimates to 1.170587 m, sigma 0.008107 m, CONFIRMED_SAFE.
+The labelled physical width is 1.200 m (safe).
+
+This is a live formal example of UNCERTAIN -> additional viewpoint ->
+two accepted LiDAR views fused -> confirmed decision. All six raw frames,
+medians, intermediate decisions and final fusion replay exactly within
+numeric tolerance. The first-view naive decision was already SAFE and
+correct: the case verifies the reinspection mechanism, not an accuracy
+improvement over the baseline. It was the only additional target viewpoint
+in the 30 formal runs. Target observation poses total 40 single vs 41 selective.
+
+NAVIGATION EXCEPTION: F28 / C single / repetition 4
+Goals 23, 24 and 25 were recorded FAILED; subsequent goals continued.
+The saved status at those failures was RELIABLE and SLAM-consistent.
+All five labelled targets were found and correctly classified and the robot
+returned home. Preserve this run in every formal denominator. Do not replace
+it with a successful rerun. The report establishes the failed goals from
+recorded outcomes; it does not claim a proven navigation root cause.
+
+EXTRA CANDIDATES
+There were six candidates unmatched to the eight labelled test passages,
+all in Scene C. They remain in formal_all_candidates.csv and raw records.
+F26/P5 stayed UNCERTAIN after its three raw scans had insufficient jamb
+returns. F28/P6 was classified SAFE but has no adjudicated test-passage
+label. Neither its correctness nor a general false-positive rate can be
+inferred from the labelled target accuracy. Do not say every detected
+candidate was correctly classified.
+
+AUDIT AND PROVENANCE
+The final cumulative export contains all 30 test-started attempts plus three
+retained prestart failures (F01 initial SIGINT, F04 SLAM readiness, F14 GT
+alignment readiness). These three were before test motion and did not consume
+formal slots. No test-started trial was discarded or replaced.
+
+Offline verification replayed detection on all 30 saved maps, ground-truth
+matching, all 261 raw frames (including three reproduced extraction failures),
+87 pose medians, final decisions and selective fusions. Position errors were
+recomputed from all 17,792 GT CSV rows; RMSE intervals contain 17,762 rows.
+All saved values matched. Each individual C export agrees with the cumulative
+export, except the expected growth of all_attempts.csv. Earlier A/B artifacts
+are unchanged. All 35 frozen source/config files included in the export match
+the manifest; all 157 manifest entries also match the separately retained
+original Member2 kit in this local review.
+
+Startup helpers changed during the campaign (SLAM lifecycle recovery, then
+GT readiness/message buffering). Per-attempt helper hashes and revisions are
+retained. Peer model, thresholds, worlds, waypoints and test logic remained
+frozen. GT wrapper health confirms readiness/alignment before test motion
+and requests no extra localiser updates; filter update_count may also include
+natural updates and is not a count of forced checkpoint service requests.
+The runtime runner verified the installed overlay; this review checks its
+archived evidence and cannot retrospectively inspect the live process memory.
+
+SCOPE AND LIMITATIONS
+- Fixed waypoint tours, not autonomous frontier selection or formal keepout
+  enforcement. Earlier development evidence is separate.
+- Five fresh sessions per condition; no explicit independent random seeds.
+- Ground truth uses initial world-to-SLAM alignment. RMSE averages recorded
+  pose-update samples in the test-process interval, not time-weighted coverage
+  of the complete trajectory. No overall Markov advantage over SLAM is shown.
+- Both strategies have ceiling target accuracy here. Reinspection is demonstrated,
+  but improved accuracy, calibrated confidence coverage and general superiority
+  are not established by this dataset.
+- Original offline suite status remains 48 passed / 3 older Member3 expectation
+  mismatches against v5.3. No model or assertion was changed to force a pass.
+
+FILES
+formal_30_trials.csv: one row per formal slot, including navigation and GT metrics.
+formal_80_target_decisions.csv: matched targets, exact last-pose widths and fused widths.
+formal_all_candidates.csv: includes unmatched candidates.
+formal_aggregate.csv: the six descriptive condition summaries.
+formal_runtime_comparison.png: all run times with mean and sample SD.
+formal_30_trial_audit.json: machine-readable audit, exceptions and provenance.
+F26_C2_reinspection_replay.json and evidence/: concrete F26 and F28 records.
+audit_formal_campaign.py: portable offline replay script (requires numpy,
+scipy, Pillow, PyYAML); run against the unzipped campaign as documented below.
+raw/formal_F30_C_selective_20261128_180653_535048.zip: complete submitted
+cumulative results export, including saved maps/scans, GT CSVs, logs, frozen
+exported core source/config, helper source and campaign manifest.
+This is a results/evidence archive, not a complete WSL operating-system backup.
+
+Offline replay example after unzipping the cumulative results into extracted/:
+python3 audit_formal_campaign.py extracted/formal_v53_20261128_125652_173143 --output replay_output
+No ROS nodes or simulator are started by the audit. Optional local-original
+and cross-archive comparisons are additional provenance checks recorded in
+the final audit; this portable replay verifies the self-contained exported files.

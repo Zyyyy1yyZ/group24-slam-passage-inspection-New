@@ -1,0 +1,112 @@
+{
+  "trial": {
+    "id": "F26",
+    "scene": "C",
+    "strategy": "selective",
+    "repetition": 3
+  },
+  "attempt": 1,
+  "created": "2026-11-28T16:54:15.651832+08:00",
+  "state": "COMPLETED",
+  "test_started": true,
+  "runner_revision": "bootstrap-v3-gt-readiness",
+  "runner_source_sha256": {
+    "gt_wrapper.py": "1708ba4a8b7e9ea75fd98143704139b51c64c3d3c09f00c939de2a7ff7bd36d2",
+    "startup.py": "810423eb00b090fa5a0cdbe23dc5f98678af3c886d29eca5db3b0a00437090ee",
+    "preflight.py": "8364d66380dfd9c4fd834840810671ee5fef486a95e2ab48e8108b0f0a7cf6e0",
+    "study.py": "dfb0f397d5281e2e978b36b3c21704ba58f615a610a0bbde5e429f5eae5b83b4",
+    "run_one.py": "4513b05080713edec0affd93b285e8c107c4ed721d8895c4648f27b7b604b09f",
+    "gt_startup.py": "2e3c8e827c3dd6e4bc4617344e4acd465ce06dca0d41a5d0b9bfd0d529b5cbed"
+  },
+  "runner_pid": 46001,
+  "boot_id": "1748e541-32e1-45e5-ac16-cbc29f8f57ad",
+  "result_dirs": [
+    "kit/results/formal_F26_C_selective_attempt_01",
+    "kit/results/gt_C_20261128_165425"
+  ],
+  "gt_ready": true,
+  "test_started_at": "2026-11-28T16:54:26.844965+08:00",
+  "test_start_sim_s": 7.803000000000001,
+  "test_exit_code": 0,
+  "test_end_sim_s": 817.392,
+  "metrics": {
+    "target_found": 5,
+    "target_missed": 0,
+    "correct": 5,
+    "false_safe": 0,
+    "false_unsafe": 0,
+    "unresolved_targets": 0,
+    "extra_candidates": 2,
+    "target_observation_poses": 6,
+    "target_extra_observation_poses": 1,
+    "all_candidate_observation_poses": 8,
+    "all_candidate_extra_observation_poses": 1,
+    "all_candidate_inspection_wall_s": 128.5,
+    "lidar_target_width_mae_m": 0.01144,
+    "goals_reached": 39,
+    "goals_total": 39,
+    "returned_home": true,
+    "program_wall_time_s": 806.4
+  },
+  "finished": "2026-11-28T17:09:16.599660+08:00",
+  "error": null,
+  "process_exit_codes": [
+    {
+      "command": [
+        "bash",
+        "/home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/run_scene.sh",
+        "C"
+      ],
+      "pid": 46032,
+      "exit": 1
+    },
+    {
+      "command": [
+        "ros2",
+        "launch",
+        "group24_markov_loc",
+        "markov_loc.launch.py",
+        "use_sim_time:=true"
+      ],
+      "pid": 46774,
+      "exit": 0
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-u",
+        "/home/zyyy/group24_formal_study/gt_wrapper.py",
+        "--kit",
+        "/home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit",
+        "--health",
+        "/home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/attempts/F26_attempt_01/gt_startup_health.json",
+        "C"
+      ],
+      "pid": 46792,
+      "exit": 0
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-u",
+        "/home/zyyy/group24_peer_trials/formal_campaigns/formal_v53_20261128_125652_173143/kit/full_test.py",
+        "C",
+        "--strategy",
+        "selective",
+        "--run-name",
+        "formal_F26_C_selective_attempt_01"
+      ],
+      "pid": 46816,
+      "exit": 0
+    }
+  ],
+  "controller_progress_failure_log_count": 16,
+  "navigation_goal_success_log_count": 48,
+  "recovery_spin_log_count": 4,
+  "gt_metrics": {
+    "gt_samples_in_test_interval": 1394,
+    "gt_metrics_available": true,
+    "markov_position_rmse_m": 0.04683642608912577,
+    "slam_position_rmse_m": 0.031610996917353834
+  }
+}
