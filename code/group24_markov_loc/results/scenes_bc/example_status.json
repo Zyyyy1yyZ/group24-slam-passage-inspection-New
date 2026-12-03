@@ -1,0 +1,41 @@
+{
+ "status": "RELIABLE",
+ "x": 4.151,
+ "y": 3.661,
+ "theta": -0.0087,
+ "sigma_xy": 0.0627,
+ "sigma_theta_deg": 3.093,
+ "cov": [
+  [
+   0.00288844,
+   -2.098e-05,
+   0.00030462
+  ],
+  [
+   -2.098e-05,
+   0.0039311,
+   2.652e-05
+  ],
+  [
+   0.00030462,
+   2.652e-05,
+   0.00291402
+  ]
+ ],
+ "entropy": 0.1694,
+ "n_modes": 1,
+ "main_mode_mass": 0.9988,
+ "modes": [
+  [
+   4.147,
+   3.659,
+   0.999
+  ]
+ ],
+ "scan_fit": 0.6337,
+ "fit_ratio": 1.0,
+ "recovery": "none",
+ "slam_consistent": true,
+ "slam_mahalanobis_sq": 0.085,
+ "stamp": 1234.5
+}

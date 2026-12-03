@@ -1,0 +1,469 @@
+{
+  "E0_tempering": [
+    {
+      "weight": 0.08,
+      "rmse": 0.010975346821994079,
+      "mean_sigma": 0.05222389902307455,
+      "frac_within_2sigma": 1.0
+    },
+    {
+      "weight": 0.15,
+      "rmse": 0.010975346821994079,
+      "mean_sigma": 0.04535416254433739,
+      "frac_within_2sigma": 1.0
+    },
+    {
+      "weight": 0.25,
+      "rmse": 0.010975346821994079,
+      "mean_sigma": 0.04097800964767082,
+      "frac_within_2sigma": 1.0
+    },
+    {
+      "weight": 0.4,
+      "rmse": 0.010975346821994077,
+      "mean_sigma": 0.037694935304994376,
+      "frac_within_2sigma": 1.0
+    }
+  ],
+  "E1_tracking": {
+    "runs": 5,
+    "updates": 1360,
+    "pos_rmse_m": 0.00978469232761867,
+    "pos_p95_m": 0.014212670403551895,
+    "pos_max_m": 0.04401136216933081,
+    "heading_rmse_deg": 0.1312364533840733,
+    "frac_within_2sigma": 1.0,
+    "odom_only_final_err_mean_m": 0.1504294542697629,
+    "odom_only_max_err_m": 0.41765545923858666,
+    "update_ms_mean": 40.437032065443816,
+    "update_ms_p95": 49.53456165001739,
+    "per_seed": [
+      {
+        "seed": 0,
+        "rmse": 0.010035121257904634,
+        "max_err": 0.04401136216933081,
+        "odom_final_err": 0.11610406072374042,
+        "reliable_frac": 1.0
+      },
+      {
+        "seed": 1,
+        "rmse": 0.010089390350701697,
+        "max_err": 0.042034249986742496,
+        "odom_final_err": 0.04470926178151878,
+        "reliable_frac": 1.0
+      },
+      {
+        "seed": 2,
+        "rmse": 0.009696264233944278,
+        "max_err": 0.029795450027107675,
+        "odom_final_err": 0.1265493001678164,
+        "reliable_frac": 1.0
+      },
+      {
+        "seed": 3,
+        "rmse": 0.009635004619302313,
+        "max_err": 0.017804493814765038,
+        "odom_final_err": 0.12305395459721581,
+        "reliable_frac": 1.0
+      },
+      {
+        "seed": 4,
+        "rmse": 0.009454979271907013,
+        "max_err": 0.016643316977093914,
+        "odom_final_err": 0.3417306940785231,
+        "reliable_frac": 1.0
+      }
+    ]
+  },
+  "E2_global": {
+    "status_counts": {
+      "RELIABLE": 272,
+      "DEGRADED": 0,
+      "AMBIGUOUS": 1,
+      "LOST": 0
+    },
+    "updates": 273,
+    "ambiguous_snapshot_update": 0,
+    "snapshot_modes": [
+      [
+        0.05036574838840039,
+        -0.013959655121117536,
+        0.5257116957642144
+      ],
+      [
+        3.9853228629062674,
+        0.00751902074104087,
+        0.47206294545370714
+      ]
+    ],
+    "first_single_reliable_update": 1,
+    "error_when_reported_reliable_m": 0.009848857801796283,
+    "note": "Scene A is point-symmetric about the doorway, so (x,y,th) and (4-x,-y,th+pi) give the same scan."
+  },
+  "E3_kidnap": {
+    "near_1.2m": [
+      {
+        "seed": 0,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 1,
+        "frac_updates_after_with_error_over_0p5m": 0.01098901098901099,
+        "frac_updates_after_slam_inconsistent": 0.01098901098901099,
+        "recovery_modes_used": [
+          "none"
+        ]
+      },
+      {
+        "seed": 1,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 1,
+        "frac_updates_after_with_error_over_0p5m": 0.010869565217391304,
+        "frac_updates_after_slam_inconsistent": 0.010869565217391304,
+        "recovery_modes_used": [
+          "none"
+        ]
+      },
+      {
+        "seed": 2,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 1,
+        "frac_updates_after_with_error_over_0p5m": 0.01098901098901099,
+        "frac_updates_after_slam_inconsistent": 0.02197802197802198,
+        "recovery_modes_used": [
+          "none"
+        ]
+      }
+    ],
+    "far_3.1m_other_room": [
+      {
+        "seed": 0,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 143,
+        "frac_updates_after_with_error_over_0p5m": 0.9791666666666666,
+        "frac_updates_after_slam_inconsistent": 1.0,
+        "recovery_modes_used": [
+          "none"
+        ]
+      },
+      {
+        "seed": 1,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 146,
+        "frac_updates_after_with_error_over_0p5m": 0.9795918367346939,
+        "frac_updates_after_slam_inconsistent": 1.0,
+        "recovery_modes_used": [
+          "none"
+        ]
+      },
+      {
+        "seed": 2,
+        "flagged_by_status_after": null,
+        "flagged_by_status_or_slam_check_after": 0,
+        "recovered_after_updates": 146,
+        "frac_updates_after_with_error_over_0p5m": 0.9795918367346939,
+        "frac_updates_after_slam_inconsistent": 1.0,
+        "recovery_modes_used": [
+          "none"
+        ]
+      }
+    ]
+  },
+  "E4_confidence": {
+    "conditions": [
+      {
+        "condition": "nominal",
+        "rmse_m": 0.011233097009159318,
+        "p95_err_m": 0.0172288917445028,
+        "mean_sigma_m": 0.0407311641071294,
+        "frac_within_2sigma": 1.0,
+        "frac_not_reliable": 0.0,
+        "frac_slam_inconsistent": 0.007352941176470588
+      },
+      {
+        "condition": "unmapped boxes",
+        "rmse_m": 0.010872232598068514,
+        "p95_err_m": 0.018000272865462682,
+        "mean_sigma_m": 0.04303717948580037,
+        "frac_within_2sigma": 1.0,
+        "frac_not_reliable": 0.0,
+        "frac_slam_inconsistent": 0.006127450980392157
+      },
+      {
+        "condition": "odometry x3 worse",
+        "rmse_m": 0.011041301557780027,
+        "p95_err_m": 0.01805591058580124,
+        "mean_sigma_m": 0.042298589778103295,
+        "frac_within_2sigma": 1.0,
+        "frac_not_reliable": 0.0,
+        "frac_slam_inconsistent": 0.008433734939759036
+      },
+      {
+        "condition": "LiDAR range 1.2 m",
+        "rmse_m": 0.05683327613261084,
+        "p95_err_m": 0.12848495561272064,
+        "mean_sigma_m": 0.09094069038425907,
+        "frac_within_2sigma": 1.0,
+        "frac_not_reliable": 0.3337393422655298,
+        "frac_slam_inconsistent": 0.0048721071863581
+      },
+      {
+        "condition": "LiDAR 85 % dropout",
+        "rmse_m": 0.0414665609272668,
+        "p95_err_m": 0.07098104487150532,
+        "mean_sigma_m": 0.04657820211337981,
+        "frac_within_2sigma": 0.9683313032886723,
+        "frac_not_reliable": 0.0,
+        "frac_slam_inconsistent": 0.02679658952496955
+      },
+      {
+        "condition": "range 1.2 m + odom x3",
+        "rmse_m": 0.103628886180896,
+        "p95_err_m": 0.2189044949218036,
+        "mean_sigma_m": 0.10061571086499067,
+        "frac_within_2sigma": 0.9903846153846154,
+        "frac_not_reliable": 0.4543269230769231,
+        "frac_slam_inconsistent": 0.004807692307692308
+      }
+    ],
+    "updates": 4936,
+    "spearman_sigma_vs_error_per_update": 0.41844162792972284,
+    "spearman_sigma_vs_rmse_across_conditions": 0.7714285714285715,
+    "frac_within_2sigma_all": 0.9931118314424635,
+    "large_error_definition_m": 0.15,
+    "large_error_updates": 140,
+    "detection_rate_status": 0.9071428571428571,
+    "detection_rate_status_or_slam_check": 0.9071428571428571,
+    "false_alarm_rate_status": 0.10946622185154295,
+    "false_alarm_rate_status_or_slam_check": 0.11864053377814845
+  },
+  "E5_localisability": {
+    "cells": 838,
+    "seconds": 63.3,
+    "median_predicted_sigma_m": 0.05160323504769258,
+    "frac_cells_globally_ambiguous": 0.9844868735083532,
+    "note": "sigma = tracking (1.5 m window); ambiguity = whole map from one scan"
+  },
+  "E6a_viewpoints": {
+    "feasible_viewpoints": 156,
+    "spearman_predicted_vs_actual_width_rmse": 0.1977683298825686,
+    "actual_width_rmse_best10pct_m": 0.004243690281944084,
+    "actual_width_rmse_median_m": 0.010508875903594278,
+    "actual_width_rmse_worst10pct_m": 0.025996771552073444,
+    "mean_bias_m": 0.005221807690474299,
+    "worst10pct_bias_m": 0.025183417460213076,
+    "min_bias_m": -0.02371851995767584,
+    "median_scan_to_scan_std_m": 0.005281520647490906,
+    "interval_coverage": 0.9818376068376068,
+    "median_overestimate_max_m": 0.036885367962986686,
+    "spearman_predicted_sigma_vs_bias": 0.7190087085710672,
+    "note": "positive bias = overestimate = risk of false SAFE; the bias repeats scan after scan from the same pose (std << bias); interval = [w - overestimate_max - 2 sigma, w + 2 sigma]"
+  },
+  "E6b_decision_demo": {
+    "threshold_m": 0.6,
+    "results": {
+      "true_width_0.55": {
+        "single": {
+          "fs": 1,
+          "fu": 0
+        },
+        "aware": {
+          "fs": 0,
+          "fu": 0,
+          "rescans": 9,
+          "extra_m": 17.354079888223954,
+          "unresolved": 0
+        },
+        "trials": 200
+      },
+      "true_width_0.58": {
+        "single": {
+          "fs": 62,
+          "fu": 0
+        },
+        "aware": {
+          "fs": 0,
+          "fu": 0,
+          "rescans": 102,
+          "extra_m": 168.08344736927313,
+          "unresolved": 0
+        },
+        "trials": 200
+      },
+      "true_width_0.62": {
+        "single": {
+          "fs": 0,
+          "fu": 3
+        },
+        "aware": {
+          "fs": 0,
+          "fu": 144,
+          "rescans": 173,
+          "extra_m": 234.5412124613968,
+          "unresolved": 141
+        },
+        "trials": 200
+      },
+      "true_width_0.65": {
+        "single": {
+          "fs": 0,
+          "fu": 0
+        },
+        "aware": {
+          "fs": 0,
+          "fu": 1,
+          "rescans": 84,
+          "extra_m": 117.21003447095026,
+          "unresolved": 1
+        },
+        "trials": 200
+      }
+    },
+    "note": "illustrative interface demo for Member 3; reference estimator, true pose"
+  },
+  "E7_map_lidar_fusion": {
+    "threshold_m": 0.51,
+    "results": {
+      "true_width_0.46": {
+        "lidar_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 1,
+          "mean_error_m": -0.008908956328695289,
+          "rmse_m": 0.014273034255452566,
+          "trials": 300
+        },
+        "map_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 68,
+          "mean_error_m": 0.001333333333333322,
+          "rmse_m": 0.020976176963403027,
+          "trials": 300
+        },
+        "fuse_v5_min": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 0,
+          "mean_error_m": -0.0064740336167905515,
+          "rmse_m": 0.011266382413607084,
+          "trials": 300
+        },
+        "fuse_new": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 0,
+          "mean_error_m": -0.005342083806058114,
+          "rmse_m": 0.011048158434751645,
+          "trials": 300
+        }
+      },
+      "true_width_0.49": {
+        "lidar_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 82,
+          "mean_error_m": -0.01096525331429487,
+          "rmse_m": 0.016232641045966317,
+          "trials": 300
+        },
+        "map_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 253,
+          "mean_error_m": 0.0021666666666666774,
+          "rmse_m": 0.018303005217723125,
+          "trials": 300
+        },
+        "fuse_v5_min": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 9,
+          "mean_error_m": -0.005138982549722835,
+          "rmse_m": 0.01762631151240285,
+          "trials": 300
+        },
+        "fuse_new": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 18,
+          "mean_error_m": -0.006420041234528211,
+          "rmse_m": 0.012117488194323539,
+          "trials": 300
+        }
+      },
+      "true_width_0.53": {
+        "lidar_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 285,
+          "mean_error_m": -0.009968438898825979,
+          "rmse_m": 0.014951599005980821,
+          "trials": 300
+        },
+        "map_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 300,
+          "mean_error_m": 0.0025000000000000022,
+          "rmse_m": 0.023979157616563617,
+          "trials": 300
+        },
+        "fuse_v5_min": {
+          "false_safe": 0,
+          "false_unsafe": 86,
+          "uncertain": 68,
+          "mean_error_m": -0.007760012825679808,
+          "rmse_m": 0.020023646653504434,
+          "trials": 300
+        },
+        "fuse_new": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 229,
+          "mean_error_m": -0.005721558557401205,
+          "rmse_m": 0.011864964932662602,
+          "trials": 300
+        }
+      },
+      "true_width_0.56": {
+        "lidar_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 91,
+          "mean_error_m": -0.009790701100804959,
+          "rmse_m": 0.0163197947611546,
+          "trials": 300
+        },
+        "map_only": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 242,
+          "mean_error_m": -0.00033333333333333365,
+          "rmse_m": 0.019748417658131515,
+          "trials": 300
+        },
+        "fuse_v5_min": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 1,
+          "mean_error_m": -0.007452699510321071,
+          "rmse_m": 0.011337450409295832,
+          "trials": 300
+        },
+        "fuse_new": {
+          "false_safe": 0,
+          "false_unsafe": 0,
+          "uncertain": 5,
+          "mean_error_m": -0.006302035469383085,
+          "rmse_m": 0.011840367072408082,
+          "trials": 300
+        }
+      }
+    },
+    "note": "counts out of trials: false_safe / false_unsafe = confirmed wrongly; uncertain = reinspect; mean_error = width (centre of its interval) - true width"
+  }
+}

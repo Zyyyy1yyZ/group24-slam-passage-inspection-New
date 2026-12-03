@@ -1,0 +1,14 @@
+MAP STAGE
+  P1 -> C3 true 0.90 safe   map raw 0.850 est 0.900 CONFIRMED_SAFE
+  P2 -> C5 true 0.56 safe   map raw 0.500 est 0.550 UNCERTAIN
+  P3 -> C2 true 1.20 safe   map raw 1.163 est 1.213 CONFIRMED_SAFE
+  P4 -> C1 true 0.46 unsafe map raw 0.400 est 0.450 CONFIRMED_UNSAFE
+  X3 -> C4 true 0.70 safe   map raw 0.650 est 0.700 CONFIRMED_SAFE
+  X4 -> C4 true 0.70 safe   map raw 0.700 est 0.750 CONFIRMED_SAFE
+LIDAR STAGE (every scan within 0.4-2.5 m of a passage, using Markov pose + LiDAR offset -0.064)
+  C3 true 0.90 (safe): scans 554 {'UNCERTAIN': 272, 'CONFIRMED_SAFE': 282}  wrong=0  widths [0.869 0.906 0.991]
+  C5 true 0.56 (safe): scans 363 {'UNCERTAIN': 166, 'CONFIRMED_SAFE': 197}  wrong=0  widths [0.348 0.559 0.657]
+  C2 true 1.20 (safe): scans 344 {'UNCERTAIN': 150, 'CONFIRMED_SAFE': 194}  wrong=0  widths [1.17  1.206 1.284]
+  C1 true 0.46 (unsafe): scans 360 {'UNCERTAIN': 301, 'CONFIRMED_UNSAFE': 59}  wrong=0  widths [0.257 0.443 0.485]
+  C4 true 0.70 (safe): scans 311 {'CONFIRMED_SAFE': 113, 'UNCERTAIN': 198}  wrong=0  widths [0.668 0.704 0.802]
+  C4 true 0.70 (safe): scans 304 {'UNCERTAIN': 171, 'CONFIRMED_SAFE': 133}  wrong=0  widths [0.684 0.747 0.827]

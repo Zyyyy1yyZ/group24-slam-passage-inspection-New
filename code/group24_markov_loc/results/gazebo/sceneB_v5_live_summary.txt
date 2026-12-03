@@ -1,0 +1,13 @@
+Group 24 / Member 2 - Gazebo ground-truth test, Scene B
+written 2026-11-23 21:05
+samples 148  sim time 127 s  path 14.8 m  update rate 1.17 Hz
+world->map: yaw -0.00 deg, shift (2.000, -0.000) m
+
+Markov position error vs ground truth : mean 3.9 cm, RMSE 4.3 cm, median 3.6 cm, 95% 7.2 cm, max 11.9 cm
+SLAM   position error vs ground truth : mean 1.0 cm, RMSE 1.2 cm, median 0.9 cm, 95% 2.3 cm, max 3.5 cm
+Markov heading error                  : mean 0.14 deg, max 0.78 deg
+Reported sigma_xy                     : median 4.5 cm
+Error inside reported 95% ellipse     : 99.3 %   (ideal >= 95 %)
+Heading inside reported 2 sigma       : 100.0 %
+Updates with error > 15 cm            : 0
+Status counts                         : {'DEGRADED': 1, 'RELIABLE': 147}

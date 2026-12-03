@@ -1,0 +1,3 @@
+door_id,world_x_m,world_y_m,clear_width_m,threshold_m,expected_class
+B1,0.00,-1.25,0.46,0.51,unsafe
+B2,0.00,1.25,0.56,0.51,safe

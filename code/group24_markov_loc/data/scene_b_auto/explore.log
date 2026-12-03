@@ -1,0 +1,863 @@
+Exploration round 1
+Frontier groups with at least 5 cells: 3
+Group (629 cells): 24 sampled positions
+  Checking x=0.32, y=-0.22
+  Valid path: 0.44 m, gain=1446, score=1001.4
+  Checking x=-0.18, y=-0.57
+  Valid path: 0.62 m, gain=1494, score=922.7
+  Checking x=-0.53, y=0.28
+  Valid path: 0.63 m, gain=1353, score=829.3
+  Checking x=0.17, y=0.63
+  Valid path: 0.66 m, gain=1552, score=933.7
+  Checking x=0.52, y=0.18
+  Valid path: 0.57 m, gain=1426, score=910.4
+  Checking x=0.17, y=-0.57
+  Valid path: 0.64 m, gain=1543, score=942.4
+  Checking x=-0.63, y=-0.12
+  Valid path: 0.66 m, gain=1359, score=819.0
+  Checking x=-0.23, y=0.63
+  Valid path: 0.73 m, gain=1461, score=845.1
+  Checking x=-0.68, y=0.03
+  Valid path: 0.71 m, gain=1339, score=784.8
+  Checking x=0.32, y=0.38
+  Valid path: 0.50 m, gain=1496, score=999.3
+  Checking x=-0.13, y=-0.57
+  Valid path: 0.61 m, gain=1520, score=944.3
+  Checking x=0.22, y=0.63
+  Valid path: 0.68 m, gain=1547, score=921.9
+  Checking x=0.47, y=-0.12
+  Valid path: 0.56 m, gain=1476, score=946.1
+Group (6 cells): 1 sampled positions
+Group (5 cells): 1 sampled positions
+Selected: x=0.32, y=-0.22, path=0.44 m, gain=1446, score=1001.4
+Navigating: x=0.32, y=-0.22
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 0.32
+      y: -0.22
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: e49a48abc0d44617bafc55f83275305e
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 2
+Frontier groups with at least 5 cells: 3
+Group (629 cells): 24 sampled positions
+  Checking x=0.17, y=-0.52
+  Valid path: 0.54 m, gain=1546, score=1006.9
+  Checking x=-0.18, y=-0.57
+  Valid path: 0.69 m, gain=1494, score=882.8
+  Checking x=-0.53, y=0.28
+  Valid path: 0.81 m, gain=1353, score=747.0
+  Checking x=0.17, y=0.63
+  Valid path: 0.64 m, gain=1552, score=949.0
+  Checking x=0.52, y=0.18
+  Valid path: 0.38 m, gain=1426, score=1031.4
+  Checking x=0.17, y=-0.57
+  Valid path: 0.59 m, gain=1543, score=973.3
+  Checking x=-0.63, y=-0.12
+  Valid path: 0.86 m, gain=1359, score=731.2
+  Checking x=-0.23, y=0.63
+  Valid path: 0.80 m, gain=1461, score=809.8
+  Checking x=-0.68, y=0.03
+  Valid path: 0.91 m, gain=1339, score=702.5
+  Checking x=0.32, y=0.38
+  Valid path: 0.41 m, gain=1496, score=1062.9
+  Checking x=-0.13, y=-0.57
+  Valid path: 0.67 m, gain=1520, score=910.6
+  Checking x=0.22, y=0.63
+  Valid path: 0.64 m, gain=1547, score=946.0
+  Checking x=0.52, y=0.08
+  Valid path: 0.35 m, gain=1420, score=1055.8
+Group (6 cells): 1 sampled positions
+Group (5 cells): 1 sampled positions
+Selected: x=0.32, y=0.38, path=0.41 m, gain=1496, score=1062.9
+Navigating: x=0.32, y=0.38
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 0.32
+      y: 0.38
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 9ffb26e849574083a80bc1d61350efd0
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 3
+Frontier groups with at least 5 cells: 13
+Group (904 cells): 24 sampled positions
+  Checking x=0.17, y=-1.13
+  Valid path: 1.56 m, gain=622, score=243.2
+  Checking x=-1.13, y=0.27
+  Valid path: 1.46 m, gain=404, score=164.4
+  Checking x=-0.58, y=-0.58
+  Valid path: 1.31 m, gain=482, score=208.6
+  Checking x=0.82, y=-0.53
+  Valid path: 1.11 m, gain=449, score=213.2
+  Checking x=-0.43, y=-1.08
+  Valid path: 1.66 m, gain=591, score=222.4
+  Checking x=-0.93, y=0.02
+  Valid path: 1.32 m, gain=380, score=164.1
+  Checking x=1.12, y=-0.03
+  Valid path: 0.98 m, gain=376, score=189.5
+  Checking x=-0.03, y=-1.13
+  Valid path: 1.58 m, gain=599, score=232.0
+  Checking x=-0.93, y=-0.03
+  Valid path: 1.31 m, gain=389, score=168.1
+Group (886 cells): 24 sampled positions
+  Checking x=-0.18, y=1.37
+  Valid path: 1.14 m, gain=500, score=233.3
+  Checking x=-1.13, y=0.27
+  Valid path: 1.46 m, gain=404, score=164.4
+  Checking x=0.97, y=0.67
+  Valid path: 0.74 m, gain=409, score=234.7
+  Checking x=-0.63, y=0.67
+  Valid path: 1.00 m, gain=393, score=196.3
+  Checking x=0.72, y=1.27
+  Valid path: 0.99 m, gain=484, score=243.4
+  Checking x=-0.98, y=0.27
+  Valid path: 1.31 m, gain=406, score=175.9
+  Checking x=-0.28, y=1.27
+  Valid path: 1.10 m, gain=512, score=244.2
+  Checking x=0.22, y=1.32
+  Valid path: 1.01 m, gain=478, score=238.3
+Group (18 cells): 1 sampled positions
+  Checking x=1.22, y=0.27
+  Valid path: 1.01 m, gain=354, score=176.3
+Group (16 cells): 1 sampled positions
+Group (12 cells): 1 sampled positions
+Group (9 cells): 1 sampled positions
+  Checking x=0.47, y=1.22
+  Valid path: 0.86 m, gain=489, score=263.3
+Group (9 cells): 1 sampled positions
+Group (8 cells): 1 sampled positions
+  Checking x=0.02, y=1.32
+  Valid path: 1.03 m, gain=510, score=250.9
+Selected: x=0.47, y=1.22, path=0.86 m, gain=489, score=263.3
+Navigating: x=0.47, y=1.22
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 0.47
+      y: 1.22
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: a5145ddf3a7e4ecb95c834aa31560f4e
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 4
+Frontier groups with at least 5 cells: 22
+Group (397 cells): 12 sampled positions
+  Checking x=-0.68, y=-1.23
+  Valid path: 2.73 m, gain=243, score=65.1
+  Checking x=-1.63, y=-0.08
+  Valid path: 2.55 m, gain=125, score=35.2
+  Checking x=-0.78, y=-0.63
+  Valid path: 2.26 m, gain=191, score=58.6
+  Checking x=-0.43, y=-1.43
+  Valid path: 2.82 m, gain=238, score=62.3
+  Checking x=-0.73, y=-1.13
+  Valid path: 2.66 m, gain=233, score=63.6
+  Checking x=-1.23, y=-0.13
+  Valid path: 2.22 m, gain=123, score=38.2
+Group (288 cells): 11 sampled positions
+  Checking x=1.22, y=-0.63
+  Valid path: 2.02 m, gain=172, score=57.0
+  Checking x=0.57, y=-1.43
+  Valid path: 2.66 m, gain=235, score=64.3
+  Checking x=0.87, y=-1.13
+  Valid path: 2.38 m, gain=296, score=87.5
+Group (180 cells): 7 sampled positions
+  Checking x=-0.78, y=1.72
+  Valid path: 1.49 m, gain=103, score=41.3
+  Checking x=-0.13, y=2.17
+  Valid path: 1.24 m, gain=69, score=30.8
+  Checking x=-0.78, y=1.52
+  Valid path: 1.42 m, gain=100, score=41.3
+Group (165 cells): 7 sampled positions
+  Checking x=1.67, y=1.07
+  Valid path: 1.21 m, gain=317, score=143.4
+Group (58 cells): 3 sampled positions
+  Checking x=-1.23, y=0.92
+  Valid path: 1.84 m, gain=95, score=33.4
+  Checking x=-0.78, y=1.17
+  Valid path: 1.34 m, gain=78, score=33.4
+Group (53 cells): 3 sampled positions
+  Checking x=1.37, y=1.37
+  Valid path: 0.86 m, gain=231, score=124.2
+  Checking x=1.52, y=1.22
+  Valid path: 0.99 m, gain=285, score=143.6
+Group (34 cells): 1 sampled positions
+  Checking x=1.02, y=1.92
+  Valid path: 0.89 m, gain=125, score=66.2
+Group (26 cells): 1 sampled positions
+  Checking x=0.57, y=-1.43
+  Valid path: 2.66 m, gain=235, score=64.3
+Selected: x=1.52, y=1.22, path=0.99 m, gain=285, score=143.6
+Navigating: x=1.52, y=1.22
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 1.52
+      y: 1.22
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 7dc07dcbb88347d288d24e48ecf10dce
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 5
+Frontier groups with at least 5 cells: 25
+Group (260 cells): 9 sampled positions
+  Checking x=-0.73, y=-1.78
+  Valid path: 3.67 m, gain=104, score=22.3
+  Checking x=-1.63, y=-0.63
+  Valid path: 3.54 m, gain=71, score=15.6
+  Checking x=-0.48, y=-1.93
+  Valid path: 3.68 m, gain=91, score=19.5
+  Checking x=-1.08, y=-1.08
+  Valid path: 3.35 m, gain=105, score=24.1
+Group (170 cells): 7 sampled positions
+  Checking x=2.12, y=1.27
+  Valid path: 0.81 m, gain=983, score=544.2
+  Checking x=2.32, y=1.32
+  Valid path: 1.03 m, gain=1159, score=571.8
+Group (79 cells): 2 sampled positions
+Group (41 cells): 2 sampled positions
+  Checking x=1.62, y=-0.93
+  Valid path: 2.62 m, gain=240, score=66.2
+Group (26 cells): 1 sampled positions
+  Checking x=-1.48, y=1.47
+  Valid path: 2.89 m, gain=23, score=5.9
+Group (21 cells): 1 sampled positions
+  Checking x=0.77, y=-2.13
+  Valid path: 3.50 m, gain=100, score=22.2
+Group (16 cells): 1 sampled positions
+  Checking x=1.67, y=1.82
+  Valid path: 1.01 m, gain=95, score=47.3
+Group (16 cells): 1 sampled positions
+  Checking x=0.72, y=-1.83
+  Valid path: 3.20 m, gain=115, score=27.4
+Selected: x=2.32, y=1.32, path=1.03 m, gain=1159, score=571.8
+Navigating: x=2.32, y=1.32
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 2.32
+      y: 1.32
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 8f2e28bb267f4c919acb69865a9a2996
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 6
+Frontier groups with at least 5 cells: 17
+Group (517 cells): 19 sampled positions
+  Checking x=3.27, y=1.57
+  Valid path: 1.24 m, gain=1074, score=478.9
+  Checking x=2.02, y=1.27
+  Too close: path=0.14 m
+  Checking x=2.82, y=1.67
+  Valid path: 1.07 m, gain=872, score=421.4
+  Checking x=2.92, y=1.17
+  Valid path: 0.86 m, gain=1197, score=642.2
+  Checking x=2.02, y=1.32
+  Too close: path=0.14 m
+  Checking x=2.62, y=1.12
+  Valid path: 0.56 m, gain=1080, score=690.9
+  Checking x=3.27, y=1.42
+  Valid path: 1.17 m, gain=1145, score=526.6
+  Checking x=2.97, y=1.62
+  Valid path: 1.05 m, gain=947, score=462.1
+Group (184 cells): 8 sampled positions
+  Checking x=-0.78, y=-1.73
+  Valid path: 4.46 m, gain=72, score=13.2
+  Checking x=-0.53, y=-2.13
+  Valid path: 4.69 m, gain=60, score=10.5
+  Checking x=-1.13, y=-1.18
+  Valid path: 4.27 m, gain=75, score=14.2
+  Checking x=-0.78, y=-1.53
+  Valid path: 4.30 m, gain=75, score=14.1
+Group (31 cells): 1 sampled positions
+  Checking x=1.32, y=-2.08
+  Valid path: 4.27 m, gain=135, score=25.6
+Group (29 cells): 1 sampled positions
+  Checking x=1.72, y=-1.23
+  Valid path: 3.72 m, gain=484, score=102.6
+Group (16 cells): 1 sampled positions
+Group (11 cells): 1 sampled positions
+  Checking x=-1.63, y=-0.63
+  Valid path: 4.36 m, gain=44, score=8.2
+Group (10 cells): 1 sampled positions
+Group (8 cells): 1 sampled positions
+  Checking x=-1.48, y=1.52
+  Valid path: 3.69 m, gain=11, score=2.3
+Selected: x=2.62, y=1.12, path=0.56 m, gain=1080, score=690.9
+Navigating: x=2.62, y=1.12
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 2.62
+      y: 1.12
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 1249e0fb3917467aaad23ddca9ee4667
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 7
+Frontier groups with at least 5 cells: 17
+Group (517 cells): 19 sampled positions
+  Checking x=3.27, y=1.57
+  Valid path: 0.94 m, gain=1074, score=554.8
+  Checking x=2.02, y=1.27
+  Valid path: 0.44 m, gain=482, score=335.8
+  Checking x=2.82, y=1.67
+  Valid path: 0.78 m, gain=872, score=491.1
+  Checking x=2.92, y=1.22
+  Valid path: 0.49 m, gain=1164, score=779.6
+  Checking x=2.02, y=1.32
+  Valid path: 0.44 m, gain=483, score=336.5
+  Checking x=3.27, y=1.42
+  Valid path: 0.87 m, gain=1145, score=610.8
+  Checking x=2.97, y=1.62
+  Valid path: 0.75 m, gain=947, score=540.5
+Group (184 cells): 8 sampled positions
+  Checking x=-0.78, y=-1.73
+  Valid path: 4.73 m, gain=72, score=12.6
+  Checking x=-0.53, y=-2.13
+  Valid path: 4.96 m, gain=60, score=10.1
+  Checking x=-1.13, y=-1.18
+  Valid path: 4.55 m, gain=75, score=13.5
+  Checking x=-0.78, y=-1.53
+  Valid path: 4.57 m, gain=75, score=13.5
+Group (31 cells): 1 sampled positions
+  Checking x=1.32, y=-2.08
+  Valid path: 4.54 m, gain=135, score=24.4
+Group (29 cells): 1 sampled positions
+  Checking x=1.72, y=-1.23
+  Valid path: 3.90 m, gain=484, score=98.9
+Group (16 cells): 1 sampled positions
+Group (11 cells): 1 sampled positions
+  Checking x=-1.63, y=-0.63
+  Valid path: 4.63 m, gain=44, score=7.8
+Group (10 cells): 1 sampled positions
+Group (8 cells): 1 sampled positions
+  Checking x=-1.48, y=1.52
+  Valid path: 4.00 m, gain=11, score=2.2
+Selected: x=2.92, y=1.22, path=0.49 m, gain=1164, score=779.6
+Navigating: x=2.92, y=1.22
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 2.92
+      y: 1.22
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 09c150c999c14e5eb86a576d4a73f390
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 8
+Frontier groups with at least 5 cells: 17
+Group (765 cells): 24 sampled positions
+  Checking x=1.67, y=-0.09
+  Valid path: 3.19 m, gain=3, score=0.7
+  Checking x=3.57, y=0.76
+  Valid path: 1.01 m, gain=961, score=478.2
+  Checking x=2.62, y=0.56
+  Valid path: 0.84 m, gain=742, score=403.2
+  Checking x=3.82, y=0.96
+  Valid path: 1.18 m, gain=900, score=412.2
+  Checking x=2.42, y=0.66
+  Valid path: 0.81 m, gain=583, score=322.4
+  Checking x=3.97, y=1.46
+  Valid path: 1.27 m, gain=580, score=256.0
+  Checking x=2.97, y=0.71
+  Valid path: 0.62 m, gain=772, score=477.9
+Group (162 cells): 8 sampled positions
+  Checking x=-1.08, y=-1.29
+  Valid path: 4.94 m, gain=80, score=13.5
+  Checking x=-1.13, y=-1.19
+  Valid path: 4.90 m, gain=72, score=12.2
+  Checking x=-0.73, y=-1.94
+  Valid path: 5.25 m, gain=68, score=10.9
+  Checking x=-0.78, y=-1.54
+  Valid path: 4.94 m, gain=69, score=11.6
+Group (89 cells): 5 sampled positions
+  Checking x=2.67, y=1.76
+  Valid path: 0.71 m, gain=210, score=123.0
+  Checking x=3.52, y=2.01
+  Valid path: 1.18 m, gain=230, score=105.3
+  Checking x=1.72, y=2.16
+  Valid path: 2.10 m, gain=0, score=0.0
+  Checking x=3.17, y=1.81
+  Valid path: 0.75 m, gain=256, score=146.6
+  Checking x=2.47, y=1.71
+  Valid path: 0.74 m, gain=171, score=98.4
+Group (57 cells): 3 sampled positions
+  Checking x=1.67, y=-1.54
+  Valid path: 4.64 m, gain=249, score=44.2
+  Checking x=1.67, y=-1.04
+  Valid path: 4.17 m, gain=257, score=49.7
+Group (26 cells): 1 sampled positions
+  Checking x=3.97, y=1.46
+  Valid path: 1.27 m, gain=580, score=256.0
+Group (18 cells): 1 sampled positions
+  Checking x=3.82, y=0.96
+  Valid path: 1.18 m, gain=900, score=412.2
+Group (17 cells): 1 sampled positions
+Group (17 cells): 1 sampled positions
+  Checking x=1.32, y=-2.14
+  Valid path: 4.97 m, gain=95, score=15.9
+Selected: x=3.57, y=0.76, path=1.01 m, gain=961, score=478.2
+Navigating: x=3.57, y=0.76
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 3.57
+      y: 0.76
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: fda575e379ee4a5e873337755e56d351
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 9
+Frontier groups with at least 5 cells: 15
+Group (964 cells): 24 sampled positions
+  Checking x=2.37, y=0.51
+  Valid path: 1.29 m, gain=156, score=68.1
+  Checking x=4.57, y=0.81
+  Valid path: 0.99 m, gain=410, score=206.5
+  Checking x=3.97, y=0.31
+  Valid path: 0.64 m, gain=616, score=375.8
+  Checking x=2.97, y=-0.09
+  Valid path: 1.08 m, gain=527, score=253.4
+  Checking x=1.67, y=-0.39
+  Valid path: 4.39 m, gain=4, score=0.7
+  Checking x=1.67, y=-1.54
+  Valid path: 5.55 m, gain=105, score=16.0
+  Checking x=4.17, y=0.41
+  Valid path: 0.74 m, gain=573, score=330.1
+  Checking x=3.32, y=0.26
+  Valid path: 0.60 m, gain=459, score=286.4
+  Checking x=5.22, y=1.21
+  Valid path: 1.70 m, gain=274, score=101.5
+  Checking x=1.67, y=-1.04
+  Valid path: 5.08 m, gain=158, score=26.0
+Group (162 cells): 8 sampled positions
+  Checking x=-1.08, y=-1.29
+  Valid path: 5.88 m, gain=80, score=11.6
+  Checking x=-1.13, y=-1.19
+  Valid path: 5.84 m, gain=72, score=10.5
+  Checking x=-0.73, y=-1.94
+  Valid path: 6.17 m, gain=68, score=9.5
+  Checking x=-0.78, y=-1.54
+  Valid path: 5.87 m, gain=69, score=10.0
+Group (60 cells): 3 sampled positions
+  Checking x=4.72, y=1.96
+  Valid path: 1.67 m, gain=99, score=37.1
+  Checking x=4.62, y=2.06
+  Valid path: 1.68 m, gain=64, score=23.9
+Group (53 cells): 2 sampled positions
+  Checking x=5.22, y=1.51
+  Valid path: 1.82 m, gain=196, score=69.6
+Group (50 cells): 2 sampled positions
+  Checking x=5.22, y=1.21
+  Valid path: 1.70 m, gain=274, score=101.5
+Group (23 cells): 1 sampled positions
+  Checking x=5.22, y=1.41
+  Valid path: 1.77 m, gain=207, score=74.8
+Group (22 cells): 1 sampled positions
+Group (17 cells): 1 sampled positions
+  Checking x=1.32, y=-2.14
+  Valid path: 5.88 m, gain=64, score=9.3
+Selected: x=3.97, y=0.31, path=0.64 m, gain=616, score=375.8
+Navigating: x=3.97, y=0.31
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 3.97
+      y: 0.31
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: f3a039aff1cc4c5f94cae3b49d1758a7
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 10
+Frontier groups with at least 5 cells: 18
+Group (1026 cells): 24 sampled positions
+  Checking x=3.97, y=-0.69
+  Valid path: 1.11 m, gain=400, score=189.9
+  Checking x=1.67, y=-0.89
+  Valid path: 5.51 m, gain=26, score=4.0
+  Checking x=5.22, y=0.16
+  Valid path: 1.27 m, gain=220, score=96.8
+  Checking x=2.97, y=-0.59
+  Valid path: 1.45 m, gain=170, score=69.3
+  Checking x=4.77, y=-0.04
+  Valid path: 0.89 m, gain=268, score=141.6
+  Checking x=5.17, y=0.11
+  Valid path: 1.24 m, gain=238, score=106.5
+  Checking x=2.72, y=-0.79
+  Valid path: 1.78 m, gain=188, score=67.7
+  Checking x=3.67, y=-0.59
+  Valid path: 1.06 m, gain=298, score=144.6
+Group (143 cells): 6 sampled positions
+  Checking x=-0.93, y=-1.44
+  Valid path: 6.48 m, gain=76, score=10.2
+  Checking x=-1.58, y=-0.64
+  Valid path: 6.52 m, gain=50, score=6.7
+  Checking x=-0.68, y=-1.94
+  Valid path: 6.74 m, gain=62, score=8.0
+Group (73 cells): 3 sampled positions
+  Checking x=1.67, y=-1.59
+  Valid path: 6.18 m, gain=37, score=5.2
+Group (20 cells): 1 sampled positions
+  Checking x=5.67, y=1.81
+  Valid path: 2.17 m, gain=22, score=6.9
+Group (17 cells): 1 sampled positions
+Group (17 cells): 1 sampled positions
+  Checking x=1.22, y=-2.14
+  Valid path: 6.45 m, gain=28, score=3.8
+Group (16 cells): 1 sampled positions
+  Checking x=4.82, y=2.01
+  Valid path: 1.83 m, gain=12, score=4.2
+Group (14 cells): 1 sampled positions
+  Checking x=-0.68, y=-1.94
+  Valid path: 6.74 m, gain=62, score=8.0
+Selected: x=3.97, y=-0.69, path=1.11 m, gain=400, score=189.9
+Navigating: x=3.97, y=-0.69
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 3.97
+      y: -0.69
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: ad9f8721919d423db05c6d26b3bb1fd1
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 11
+Frontier groups with at least 5 cells: 21
+Group (375 cells): 12 sampled positions
+  Checking x=4.97, y=-0.24
+  Valid path: 1.03 m, gain=75, score=36.9
+  Checking x=4.27, y=-1.49
+  Valid path: 0.89 m, gain=142, score=75.1
+  Checking x=4.47, y=-1.19
+  Valid path: 0.71 m, gain=150, score=87.7
+  Checking x=4.82, y=-0.94
+  Valid path: 0.89 m, gain=137, score=72.6
+  Checking x=4.47, y=-1.44
+  Valid path: 0.92 m, gain=145, score=75.4
+  Checking x=5.27, y=-0.24
+  Valid path: 1.33 m, gain=87, score=37.3
+Group (143 cells): 6 sampled positions
+  Checking x=-0.93, y=-1.44
+  Valid path: 7.20 m, gain=76, score=9.3
+  Checking x=-1.58, y=-0.64
+  Valid path: 7.23 m, gain=50, score=6.1
+  Checking x=-0.68, y=-1.94
+  Valid path: 7.46 m, gain=62, score=7.3
+Group (27 cells): 1 sampled positions
+  Checking x=2.47, y=-1.59
+  Valid path: 1.84 m, gain=63, score=22.2
+Group (21 cells): 1 sampled positions
+  Checking x=2.52, y=-1.59
+  Valid path: 1.79 m, gain=50, score=17.9
+Group (19 cells): 1 sampled positions
+  Checking x=5.27, y=-0.24
+  Valid path: 1.33 m, gain=87, score=37.3
+Group (17 cells): 1 sampled positions
+  Checking x=1.22, y=-2.14
+  Valid path: 7.16 m, gain=23, score=2.8
+Group (14 cells): 1 sampled positions
+  Checking x=-0.68, y=-1.94
+  Valid path: 7.46 m, gain=62, score=7.3
+Group (14 cells): 1 sampled positions
+  Checking x=2.47, y=-1.59
+  Valid path: 1.84 m, gain=63, score=22.2
+Selected: x=4.47, y=-1.19, path=0.71 m, gain=150, score=87.7
+Navigating: x=4.47, y=-1.19
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 4.47
+      y: -1.19
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 779675e6f0634252a44bbc7d9ac40c71
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Exploration round 12
+Frontier groups with at least 5 cells: 16
+Group (106 cells): 3 sampled positions
+  Checking x=-1.08, y=-1.79
+  Valid path: 8.27 m, gain=57, score=6.1
+  Checking x=-1.58, y=-0.64
+  Valid path: 7.93 m, gain=34, score=3.8
+Group (42 cells): 1 sampled positions
+Group (22 cells): 1 sampled positions
+  Checking x=5.17, y=-1.44
+  Valid path: 0.74 m, gain=35, score=20.1
+Group (18 cells): 1 sampled positions
+  Checking x=4.77, y=-2.14
+  Valid path: 1.04 m, gain=28, score=13.7
+Group (17 cells): 1 sampled positions
+  Checking x=1.22, y=-2.14
+  Valid path: 7.86 m, gain=20, score=2.3
+Group (13 cells): 1 sampled positions
+  Checking x=5.17, y=-1.49
+  Valid path: 0.76 m, gain=31, score=17.6
+Group (11 cells): 1 sampled positions
+  Checking x=-1.03, y=-1.99
+  Valid path: 8.41 m, gain=57, score=6.1
+Group (10 cells): 1 sampled positions
+  Checking x=2.57, y=-1.89
+  Valid path: 2.14 m, gain=13, score=4.1
+Selected: x=5.17, y=-1.44, path=0.74 m, gain=35, score=20.1
+Navigating: x=5.17, y=-1.44
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 5.17
+      y: -1.44
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: ac5535652a894626828e7a8baad0131d
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Reached the 12-goal test limit.
+Returning to the recorded start (0.0, 0.0)
+Navigating: x=0.0, y=0.0
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: e43c343e94d84d2590d1f8065d2078e5
+
+Result:
+    error_code: 0
+error_msg: ''
+
+Goal finished with status: SUCCEEDED
+Return to start succeeded.

@@ -1,0 +1,6 @@
+MAP STAGE
+  P1 -> B2 true 0.56 safe   map raw 0.517 est 0.567 CONFIRMED_SAFE
+  X1 -> B1 true 0.46 unsafe map raw 0.450 est 0.500 UNCERTAIN
+LIDAR STAGE (every scan within 0.4-2.5 m of a passage, using Markov pose + LiDAR offset -0.064)
+  B2 true 0.56 (safe): scans 264 {'CONFIRMED_SAFE': 124, 'UNCERTAIN': 140}  wrong=0  widths [0.479 0.563 0.638]
+  B1 true 0.46 (unsafe): scans 262 {'UNCERTAIN': 239, 'CONFIRMED_UNSAFE': 23}  wrong=0  widths [0.335 0.498 0.534]

@@ -1,0 +1,207 @@
+{
+  "scene_b": {
+    "title": "Scene B (autonomous run 01, 12 goals)",
+    "map_from_world_offset": [
+      2.0325,
+      0.03250000000000017
+    ],
+    "fit": {
+      "best_score": -0.10536051565782628,
+      "plateau_cells": 16,
+      "plateau_x": [
+        2.0300000000000002,
+        2.035
+      ],
+      "plateau_y": [
+        0.015000000000000152,
+        0.05000000000000018
+      ]
+    },
+    "passages_from_map": {
+      "B1": {
+        "true_width_m": 0.46,
+        "truth": "unsafe",
+        "map_centre": [
+          2.033,
+          -1.217
+        ],
+        "map_width_raw_m": 0.4,
+        "unknown_cells_in_gap": true,
+        "naive": "unsafe",
+        "corrected_m": 0.45,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "CONFIRMED_UNSAFE"
+      },
+      "B2": {
+        "true_width_m": 0.56,
+        "truth": "safe",
+        "map_centre": [
+          2.033,
+          1.283
+        ],
+        "map_width_raw_m": 0.5,
+        "unknown_cells_in_gap": false,
+        "naive": "unsafe",
+        "corrected_m": 0.55,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "UNCERTAIN"
+      }
+    },
+    "route": {
+      "goals": 13,
+      "astar_failed_legs": 0,
+      "length_m": 15.018149625313368,
+      "crosses": {
+        "B1": false,
+        "B2": true
+      },
+      "unsafe_crossed": []
+    },
+    "localisation": {
+      "runs": 3,
+      "updates": 582,
+      "pos_rmse_m": 0.04331711440993457,
+      "pos_p95_m": 0.06214583382520606,
+      "pos_max_m": 0.0728010988928055,
+      "heading_rmse_deg": 0.17124402063683608,
+      "frac_within_2sigma": 0.9347079037800687,
+      "sigma_median_m": 0.047561878150905484,
+      "odom_only_max_err_m": 0.44451406689312317,
+      "update_ms_mean": 44.97738724913709,
+      "update_ms_p95": 60.96892170003227,
+      "status_counts": {
+        "RELIABLE": 582,
+        "DEGRADED": 0,
+        "AMBIGUOUS": 0,
+        "LOST": 0
+      },
+      "large_error_updates": 0,
+      "large_errors_flagged": null
+    }
+  },
+  "scene_c": {
+    "title": "Scene C (autonomous run 2026-11-23, 38 goals)",
+    "map_from_world_offset": [
+      4.015000000000001,
+      3.04
+    ],
+    "fit": {
+      "best_score": -7.6693196601460185,
+      "plateau_cells": 1,
+      "plateau_x": [
+        4.015000000000001,
+        4.015000000000001
+      ],
+      "plateau_y": [
+        3.04,
+        3.04
+      ]
+    },
+    "passages_from_map": {
+      "C1": {
+        "true_width_m": 0.46,
+        "truth": "unsafe",
+        "map_centre": [
+          2.015,
+          0.41
+        ],
+        "map_width_raw_m": 0.4,
+        "unknown_cells_in_gap": false,
+        "naive": "unsafe",
+        "corrected_m": 0.45,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "CONFIRMED_UNSAFE"
+      },
+      "C2": {
+        "true_width_m": 1.2,
+        "truth": "safe",
+        "map_centre": [
+          0.015,
+          2.04
+        ],
+        "map_width_raw_m": 1.15,
+        "unknown_cells_in_gap": false,
+        "naive": "safe",
+        "corrected_m": 1.2,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "CONFIRMED_SAFE"
+      },
+      "C3": {
+        "true_width_m": 0.9,
+        "truth": "safe",
+        "map_centre": [
+          4.015,
+          6.04
+        ],
+        "map_width_raw_m": 0.85,
+        "unknown_cells_in_gap": false,
+        "naive": "safe",
+        "corrected_m": 0.9,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "CONFIRMED_SAFE"
+      },
+      "C4": {
+        "true_width_m": 0.7,
+        "truth": "safe",
+        "map_centre": [
+          4.015,
+          2.04
+        ],
+        "map_width_raw_m": 0.65,
+        "unknown_cells_in_gap": false,
+        "naive": "safe",
+        "corrected_m": 0.7,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "CONFIRMED_SAFE"
+      },
+      "C5": {
+        "true_width_m": 0.56,
+        "truth": "safe",
+        "map_centre": [
+          8.015,
+          6.04
+        ],
+        "map_width_raw_m": 0.5,
+        "unknown_cells_in_gap": false,
+        "naive": "unsafe",
+        "corrected_m": 0.55,
+        "sigma_m": 0.0204,
+        "uncertainty_aware": "UNCERTAIN"
+      }
+    },
+    "route": {
+      "goals": 39,
+      "astar_failed_legs": 0,
+      "length_m": 120.12677598783313,
+      "crosses": {
+        "C1": false,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "unsafe_crossed": []
+    },
+    "localisation": {
+      "runs": 3,
+      "updates": 4480,
+      "pos_rmse_m": 0.02147912847727427,
+      "pos_p95_m": 0.03162277660168421,
+      "pos_max_m": 0.15876476309307397,
+      "heading_rmse_deg": 0.2882215719068786,
+      "frac_within_2sigma": 0.9995535714285714,
+      "sigma_median_m": 0.054793004935261784,
+      "odom_only_max_err_m": 1.474498212631624,
+      "update_ms_mean": 68.2990662249992,
+      "update_ms_p95": 94.56576745002396,
+      "status_counts": {
+        "RELIABLE": 4478,
+        "DEGRADED": 2,
+        "AMBIGUOUS": 0,
+        "LOST": 0
+      },
+      "large_error_updates": 1,
+      "large_errors_flagged": 0.0
+    }
+  }
+}
