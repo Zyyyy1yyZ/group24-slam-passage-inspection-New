@@ -1,0 +1,9 @@
+scene,passage_id,true_width_m,expected_class
+A,A1,1.20,SAFE
+B,B1,0.46,UNSAFE
+B,B2,0.56,SAFE
+C,C1,0.46,UNSAFE
+C,C2,1.20,SAFE
+C,C3,0.90,SAFE
+C,C4,0.70,SAFE
+C,C5,0.56,SAFE

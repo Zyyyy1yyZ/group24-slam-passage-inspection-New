@@ -1,0 +1,9 @@
+scene,detected_id,ground_truth_id
+A,P1,A1
+B,P1,B2
+B,P2,B1
+C,P1,C3
+C,P2,C5
+C,P3,C2
+C,P4,C4
+C,P5,C1

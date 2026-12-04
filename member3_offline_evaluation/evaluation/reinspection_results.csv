@@ -1,0 +1,2 @@
+scene,passage_id,timestamp,true_width_m,initial_width_m,initial_sigma_m,initial_decision,lidar_width_m,fused_width_m,fused_sigma_m,final_decision,viewpoint_distance_m,loc_status,slam_consistent
+B,B2,108.6,0.56,0.55,0.020412414523193152,UNCERTAIN,0.5496582326583435,0.5496665781418482,0.0031897368117958028,CONFIRMED_SAFE,0.05761475505458649,RELIABLE,True
