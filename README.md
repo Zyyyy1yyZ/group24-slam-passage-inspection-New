@@ -1,6 +1,6 @@
 # Group 24: SLAM and passage inspection
 
-This repository packages Group 24's frozen v0.5.3 project kit, the 30-run formal evaluation, and its offline map-coverage and geometric-contact supplement. It uses only the two submitted packages: `Group24_Team_Handoff_20261128.zip` and `Group24_Coverage_Collision.zip`. Later three-day reruns and a final report PDF are not included.
+This repository packages Group 24's frozen v0.5.3 integrated project kit, the 30-run formal evaluation, the offline map-coverage and geometric-contact supplement, and Member 3's independent experimental evaluation. The original formal evaluation packages are retained for traceability and reproducibility.
 
 The team is Yi Zhao (Member 1), Zikun Yang (Member 2), and Yara Albadi (Member 3). See [contribution attribution](docs/CONTRIBUTIONS.md), including how the integrated kit combines their work.
 
@@ -15,6 +15,7 @@ The team is Yi Zhao (Member 1), Zikun Yang (Member 2), and Yara Albadi (Member 3
 | `docs/historical/` | Original report/slide drafts and handoff guides, retained as historical records. |
 | `archives/` | Both complete original input ZIPs, unchanged. |
 | `PROVENANCE.json`, `files.sha256.json` | Packaging provenance and file-integrity records. |
+| member3_offline_evaluation/ | Independent passage assessment experiments, source code, datasets, dependencies, tests, results and reproduction instructions. |
 
 Project file contents are preserved from the packages. Five pytest cache files are omitted from the expanded `code/` tree, and some note filenames are normalized; the original names and files remain in the retained archives. Repository documentation and preparation/verification utilities are packaging additions.
 
@@ -52,3 +53,9 @@ F26/C2 demonstrates an additional viewpoint followed by fusion of two accepted L
 The supplementary tables report mean reference-floor coverage of 99.92% and a minimum of 99.73%. They contain zero detected geometric-contact events and zero near-miss events, with a smallest modeled footprint clearance of 2.83 cm. No physical contact sensor was recorded. The geometry analysis samples ground-truth poses and an approximate footprint, so it cannot establish a verified physical collision count or exclude contact between samples.
 
 The analysis code uses a **1 cm raster**, despite older prose describing coverage at 2.5 cm. Coverage uses one saved map at the end of exploration, excludes a 10 cm band beside obstacles, and is not a map-alignment accuracy score. Historical guides may describe earlier missing metrics or old smoke-test workflows; the reproduction guide explains the current packaged analysis without changing those records.
+
+## Independent passage assessment experiments
+
+The [Member 3 offline evaluation](member3_offline_evaluation/README.md) contains five independent experiments covering baseline method comparison, passage detection sensitivity, recorded LiDAR reinspection, LiDAR parameter sensitivity and Monte Carlo evaluation.
+
+These experiments evaluate earlier implementations separately from the frozen v0.5.3 formal simulation campaign. The directory includes the source code, datasets, dependencies, experimental results, plots, tests and instructions required to reproduce the offline experiments.
